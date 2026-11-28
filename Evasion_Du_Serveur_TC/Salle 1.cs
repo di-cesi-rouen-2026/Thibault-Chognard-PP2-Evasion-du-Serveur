@@ -54,20 +54,20 @@ namespace Evasion_Du_Serveur_TC
                         else if (!GlobalVariable.finiEnigmesSalle1)
                         {
                             int compteurEnigmesFinie = 0;
-                            List<Dictionary<string, object>> questionsDejaUtilise = new();
+                            List<int> questionsDejaUtilise = new();
                             MyMethods.RegularWriteLine(StoryText.Get("LectureEnigmeSalle1", GlobalVariable.heroName));
                             MyMethods.AttendreContinuer();
                             while (compteurEnigmesFinie < 5)
                             {
                                 Console.Clear();
-                                Dictionary<string, object> question = DatabaseClass.ObtainRandomQuestion(1);
-                                while (questionsDejaUtilise.Contains(question))
+                                Dictionary<string, object> nouvelleQuestion = DatabaseClass.ObtainRandomQuestion(1);
+                                while (questionsDejaUtilise.Contains(Convert.ToInt32(nouvelleQuestion["ID"])))
                                 {
-                                    question = DatabaseClass.ObtainRandomQuestion(1);
+                                    nouvelleQuestion = DatabaseClass.ObtainRandomQuestion(1);
                                 }
-                                MyMethods.HandleQuestion(question);
+                                MyMethods.HandleQuestion(nouvelleQuestion);
+                                questionsDejaUtilise.Add(Convert.ToInt32(nouvelleQuestion["ID"]));
                                 compteurEnigmesFinie++;
-                                questionsDejaUtilise.Add(question);
                             }
 
 

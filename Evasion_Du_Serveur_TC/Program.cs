@@ -13,10 +13,6 @@ internal class Program
 
         // Syntaxe =>  MyMethods.SlowWriteLine(StoryText.Get("CléDuTexte", GlobalVariable.heroName si besoin));
 
-        int a = 17 % 3;
-        Console.WriteLine(a);
-        MyMethods.AttendreContinuer();
-
         Intro.JeuIntro();
 
         Salle_1.JeuSalle1();

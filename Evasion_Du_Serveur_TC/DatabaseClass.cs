@@ -71,7 +71,7 @@ namespace Evasion_Du_Serveur_TC
                 ('Quel est le nom entier du type BOOL en francais','Booléen','Booling','Boolvar', 1),
                 ('En C#, est il nécessaire de préciser le type d''une variable lors de sa déclaration?', 'Oui, c''est nécessaire', 'Non', 'Il n''est possible de déclarer des variables que en Python', 1),
                 ('Une boucle while(true) s''exécute combien de fois ?','Un nombre infini de fois sans forcer la sortie de la boucle', '1 fois', '4 fois car il y a 4 lettres dans true', 1),
-                ('Deux conditions if peuvent elles être imbriquées l''une dans l''autre ?', 'Oui, elles le peuvent', 'Non', 'Uniquement si le language local du système est configuré en Portugais', 1),
+                ('Deux conditions IF peuvent elles être imbriquées l''une dans l''autre ?', 'Oui, elles le peuvent', 'Non', 'Uniquement si le language local du système est configuré en Portugais', 1),
                 ('Quel est le résultat de 17%3 ?', '2', '3', '3.4', 1),
                 ('En C#, quel opérateur logique représente OU ?', '||', '<>', 'OR', 1),
                 ('En C#, si (int a = 9; integer b = 10;), quel est le résultat de (b + a) ?', 'Une erreur, integer n''est pas un type utilisable en C#', '19', '21', 1),

@@ -48,7 +48,7 @@ INSERT OR IGNORE INTO Enigmes (Question, Reponse\_Correcte, Reponse\_Fausse\_1, 
 
 ('Une boucle while(true) s''exécute combien de fois ?','Un nombre infini de fois sans forcer la sortie de la boucle', '1 fois', '4 fois car il y a 4 lettres dans true', 1),
 
-('Deux conditions if peuvent elles être imbriquées l''une dans l''autre ?', 'Oui, elles le peuvent', 'Non', 'Uniquement si le language local du système est configuré en Portugais', 1),
+('Deux conditions IF peuvent elles être imbriquées l''une dans l''autre ?', 'Oui, elles le peuvent', 'Non', 'Uniquement si le language local du système est configuré en Portugais', 1),
 
 ('Quel est le résultat de 17%3 ?', '2', '3', '3.4', 1),
 
@@ -63,6 +63,4 @@ INSERT OR IGNORE INTO Enigmes (Question, Reponse\_Correcte, Reponse\_Fausse\_1, 
 ('Quelle valeur à 0 quand traduit en BOOL ?', 'False', 'True', 'NULL', 1),
 
 ('Quel est le numéro du premier indice d''un tableau', '0', '1', 'Les tableaux n''ont pas d''indices', 1);"
-
-
 
