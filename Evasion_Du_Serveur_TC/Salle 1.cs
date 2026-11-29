@@ -12,12 +12,12 @@ namespace Evasion_Du_Serveur_TC
             while (GlobalVariable.salleActuelle == 1)
             {
                 Console.Clear();
-                MyMethods.ImprimerPV();
+                Console.WriteLine(HeroStats.CreateHeaderUI());
                 MyMethods.RegularWriteLine("Que faire ?");
                 MyMethods.WriteMenu(GlobalVariable.menuSalle1);
                 string choix1 = Console.ReadLine();
 
-                if (!GlobalVariable.hacheObtenue)
+                if (GlobalVariable.inventaireHero.Count<1)
                 {
                     while (choix1 != "1" && choix1 != "2")
                     {
@@ -53,31 +53,17 @@ namespace Evasion_Du_Serveur_TC
                         }
                         else if (!GlobalVariable.finiEnigmesSalle1)
                         {
-                            int compteurEnigmesFinie = 0;
-                            List<int> questionsDejaUtilise = new();
+
                             MyMethods.RegularWriteLine(StoryText.Get("LectureEnigmeSalle1", GlobalVariable.heroName));
                             MyMethods.AttendreContinuer();
-                            while (compteurEnigmesFinie < 5)
-                            {
-                                Console.Clear();
-                                Dictionary<string, object> nouvelleQuestion = DatabaseClass.ObtainRandomQuestion(1);
-                                while (questionsDejaUtilise.Contains(Convert.ToInt32(nouvelleQuestion["ID"])))
-                                {
-                                    nouvelleQuestion = DatabaseClass.ObtainRandomQuestion(1);
-                                }
-                                MyMethods.HandleQuestion(nouvelleQuestion);
-                                questionsDejaUtilise.Add(Convert.ToInt32(nouvelleQuestion["ID"]));
-                                compteurEnigmesFinie++;
-                            }
-
-
+                            QuestionMethods.CycleQuestions(1);
                             GlobalVariable.finiEnigmesSalle1 = true;
                             GlobalVariable.menuSalle1["1"] = "Sortir de la salle";
                             break;
                         }
                         break;
                     case "2":
-                        GlobalVariable.hacheObtenue = true;
+                        GlobalVariable.inventaireHero.Add("Hache");
                         GlobalVariable.menuSalle1.Remove("2");
                         GlobalVariable.preventionSortieSalle1 = "";
                         MyMethods.RegularWriteLine(StoryText.Get("CasierFouiller", GlobalVariable.heroName));

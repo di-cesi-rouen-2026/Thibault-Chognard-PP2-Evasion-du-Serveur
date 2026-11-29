@@ -78,7 +78,8 @@ namespace Evasion_Du_Serveur_TC
                 ('A quoi sert un SWITCH CASE ?', 'Exécuter différents bouts de code en fonction de la valeur d''une variable', 'Changer de case dans un tableau Excel', 'Le SWITCH CASE n''existe pas', 1),
                 ('Que se passe-t-il si une condition IF est définie sans ELSE', 'La condition IF est ignorée et le code continue à s''exécuter', 'Le programme plante', 'Le programme tourne à l''infini en cherchant un ELSE', 1),
                 ('Quelle valeur à 0 quand traduit en BOOL ?', 'False', 'True', 'NULL', 1),
-                ('Quel est le numéro du premier indice d''un tableau', '0', '1', 'Les tableaux n''ont pas d''indices', 1);";
+                ('Quel est le numéro du premier indice d''un tableau', '0', '1', 'Les tableaux n''ont pas d''indices', 1),
+                ('Comment écrire (i = i+1) de façon raccourcie ?', 'i++', 'i+1', 'i>>1' , 1);";
             tableCmd.ExecuteNonQuery();
             databaseConnection.Close();
         }
@@ -109,6 +110,33 @@ namespace Evasion_Du_Serveur_TC
                     int idEnigmeChoisie = GlobalVariable.rand.Next(0, tableSize + 1);
 
                     return listeEnigme[idEnigmeChoisie];
+                }
+            }
+            
+        }
+        public static string ObtainRoomName()
+        {
+            databaseConnection.Open();
+            List<Dictionary<string, object>> listeSalle = new List<Dictionary<string,object>>();
+            string SQLiteQuery = $"SELECT * FROM Salle WHERE ID = {GlobalVariable.salleActuelle};";
+            using (SqliteCommand databaseCommand = new SqliteCommand(SQLiteQuery, databaseConnection))
+            {
+                using (SqliteDataReader databaseReader = databaseCommand.ExecuteReader())
+                {
+                    while (databaseReader.Read())
+                    {
+                        var ligneDeLaTable = new Dictionary<string, object>();
+
+                        for (int i = 0; i < databaseReader.FieldCount; i++)
+                        {
+                            ligneDeLaTable[databaseReader.GetName(i)] = databaseReader.GetValue(i);
+                        }
+
+                        listeSalle.Add(ligneDeLaTable);
+                    }
+                    databaseConnection.Close();
+
+                    return listeSalle[0]["Nom_Salle"].ToString();
                 }
             }
             
@@ -167,8 +195,6 @@ namespace Evasion_Du_Serveur_TC
                     GlobalVariable.heroName = listeObjetDansTable["Nom_Hero"].ToString();
                     GlobalVariable.pvRestant = Convert.ToInt32(listeObjetDansTable["PV_Hero"]);
                     GlobalVariable.dejaPerduPV = MyMethods.ChangerIntEnBool(Convert.ToInt32(listeObjetDansTable["Deja_Perdu_PV"]));
-                    GlobalVariable.hacheObtenue = MyMethods.ChangerIntEnBool(Convert.ToInt32(listeObjetDansTable["hache_Obtenue"]));
-                    GlobalVariable.hacheUtilisee = MyMethods.ChangerIntEnBool(Convert.ToInt32(listeObjetDansTable["Hache_Utilisee"]));
                     GlobalVariable.salleActuelle = (Convert.ToInt32(listeObjetDansTable["ID_Salle"]));
                 }
             }

@@ -62,5 +62,7 @@ INSERT OR IGNORE INTO Enigmes (Question, Reponse\_Correcte, Reponse\_Fausse\_1, 
 
 ('Quelle valeur à 0 quand traduit en BOOL ?', 'False', 'True', 'NULL', 1),
 
-('Quel est le numéro du premier indice d''un tableau', '0', '1', 'Les tableaux n''ont pas d''indices', 1);"
+('Quel est le numéro du premier indice d''un tableau', '0', '1', 'Les tableaux n''ont pas d''indices', 1)
+
+('Comment écrire (i = i+1) de façon raccourcie ?', 'i++', 'i+1', 'i>>1' , 1);"
 
