@@ -76,7 +76,7 @@ namespace Evasion_Du_Serveur_TC
                 ('En C#, quel opérateur logique représente OU ?', '||', '<>', 'OR', 1),
                 ('En C#, si (int a = 9; integer b = 10;), quel est le résultat de (b + a) ?', 'Une erreur, integer n''est pas un type utilisable en C#', '19', '21', 1),
                 ('A quoi sert un SWITCH CASE ?', 'Exécuter différents bouts de code en fonction de la valeur d''une variable', 'Changer de case dans un tableau Excel', 'Le SWITCH CASE n''existe pas', 1),
-                ('Que se passe-t-il si une condition IF est définie sans ELSE', 'La condition IF est ignorée et le code continue à s''exécuter', 'Le programme plante', 'Le programme tourne à l''infini en cherchant un ELSE', 1),
+                ('Que se passe-t-il si une condition IF est définie sans ELSE', 'La condition IF est testée et le code continue à s''exécuter', 'Le programme plante', 'Le programme tourne à l''infini en cherchant un ELSE', 1),
                 ('Quelle valeur à 0 quand traduit en BOOL ?', 'False', 'True', 'NULL', 1),
                 ('Quel est le numéro du premier indice d''un tableau', '0', '1', 'Les tableaux n''ont pas d''indices', 1),
                 ('Comment écrire (i = i+1) de façon raccourcie ?', 'i++', 'i+1', 'i>>1' , 1);";

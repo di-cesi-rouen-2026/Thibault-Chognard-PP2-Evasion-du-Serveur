@@ -58,7 +58,7 @@ INSERT OR IGNORE INTO Enigmes (Question, Reponse\_Correcte, Reponse\_Fausse\_1, 
 
 ('A quoi sert un SWITCH CASE ?', 'Exécuter différents bouts de code en fonction de la valeur d''une variable', 'Changer de case dans un tableau Excel', 'Le SWITCH CASE n''existe pas', 1),
 
-('Que se passe-t-il si une condition IF est définie sans ELSE', 'La condition IF est ignorée et le code continue à s''exécuter', 'Le programme plante', 'Le programme tourne à l''infini en cherchant un ELSE', 1),
+('Que se passe-t-il si une condition IF est définie sans ELSE', 'La condition IF est testée et le code continue à s''exécuter', 'Le programme plante', 'Le programme tourne à l''infini en cherchant un ELSE', 1),
 
 ('Quelle valeur à 0 quand traduit en BOOL ?', 'False', 'True', 'NULL', 1),
 

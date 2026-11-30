@@ -10,6 +10,7 @@ namespace Evasion_Du_Serveur_TC
         public static string playerName = "";
         public static int pvRestant = 3;
         public static bool dejaPerduPV = false;
+        public static int hacheUtilisees = 0;
         public static string heroName = "";
         public static List<string> inventaireHero = new();
         public static int salleActuelle = 1;

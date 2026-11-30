@@ -25,16 +25,36 @@ namespace Evasion_Du_Serveur_TC
                 MyMethods.FastWriteLine($"{index + 1}. {reponse}\n");
                 indexOfAnswer[index + 1] = reponse;
             }
-
+            if (GlobalVariable.inventaireHero.Contains("Hache"))
+            {
+                MyMethods.FastWriteLine("4. Utiliser une hache");
+            }
             Console.WriteLine("Faite votre choix.");
             string choixQuestion = Console.ReadLine();
-            while (choixQuestion != "1" && choixQuestion != "2" && choixQuestion != "3")
+            if (GlobalVariable.inventaireHero.Contains("Hache"))
             {
-                Console.WriteLine("INPUT ERROR");
-                Console.WriteLine("Tapez 1, 2 ou 3");
-                choixQuestion = Console.ReadLine();
+                while (choixQuestion != "1" && choixQuestion != "2" && choixQuestion != "3" && choixQuestion != "4")
+                {
+                    Console.WriteLine("INPUT ERROR");
+                    Console.WriteLine("Tapez 1, 2, 3 ou 4");
+                    choixQuestion = Console.ReadLine();
+                }
             }
-            if (indexOfAnswer[int.Parse(choixQuestion)] == questionsDictionnary["Reponse_Correcte"].ToString())
+            else
+            {
+                while (choixQuestion != "1" && choixQuestion != "2" && choixQuestion != "3")
+                        {
+                                Console.WriteLine("INPUT ERROR");
+                                Console.WriteLine("Tapez 1, 2, ou 3");
+                                choixQuestion = Console.ReadLine();
+                        }
+            }
+            
+            if (choixQuestion == "4" && GlobalVariable.inventaireHero.Contains("Hache"))
+            {
+                UtiliserHache();
+            }
+            else if (indexOfAnswer[int.Parse(choixQuestion)] == questionsDictionnary["Reponse_Correcte"].ToString() || choixQuestion == "4")
             {
                 Console.WriteLine("Bonne réponse !");
                 MyMethods.AttendreContinuer();
@@ -57,9 +77,25 @@ namespace Evasion_Du_Serveur_TC
                 {
                     nouvelleQuestion = DatabaseClass.ObtainRandomQuestion(numeroSalle);
                 }
+                MyMethods.FastWriteLine($"Question {compteurEnigmesFinie + 1}/5");
                 HandleQuestion(nouvelleQuestion);
                 questionsDejaUtilise.Add(Convert.ToInt32(nouvelleQuestion["ID"]));
                 compteurEnigmesFinie++;
+            }
+        }
+        public static void UtiliserHache()
+        {
+            if (GlobalVariable.inventaireHero.Contains("Hache"))
+            {
+                Console.Clear();
+                MyMethods.RegularWriteLine(StoryText.Get("UtiliserHache1", GlobalVariable.heroName));
+                MyMethods.AttendreContinuer();
+                GlobalVariable.hacheUtilisees++;
+                GlobalVariable.inventaireHero.Remove("Hache");
+            }
+            else
+            {
+
             }
         }
     }
