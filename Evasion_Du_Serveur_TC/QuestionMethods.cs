@@ -27,7 +27,7 @@ namespace Evasion_Du_Serveur_TC
             }
             if (GlobalVariable.inventaireHero.Contains("Hache"))
             {
-                MyMethods.FastWriteLine("4. Utiliser une hache");
+                MyMethods.FastWriteLine("4. Utiliser une hache\n");
             }
             Console.WriteLine("Faite votre choix.");
             string choixQuestion = Console.ReadLine();
@@ -88,7 +88,7 @@ namespace Evasion_Du_Serveur_TC
             if (GlobalVariable.inventaireHero.Contains("Hache"))
             {
                 Console.Clear();
-                MyMethods.RegularWriteLine(StoryText.Get("UtiliserHache1", GlobalVariable.heroName));
+                MyMethods.RegularWriteLine(StoryText.Get("UtiliserHache1", GlobalVariable.nomHero));
                 MyMethods.AttendreContinuer();
                 GlobalVariable.hacheUtilisees++;
                 GlobalVariable.inventaireHero.Remove("Hache");

@@ -60,7 +60,7 @@ INSERT OR IGNORE INTO Enigmes (Question, Reponse\_Correcte, Reponse\_Fausse\_1, 
 
 ('Que se passe-t-il si une condition IF est définie sans ELSE', 'La condition IF est testée et le code continue à s''exécuter', 'Le programme plante', 'Le programme tourne à l''infini en cherchant un ELSE', 1),
 
-('Quelle valeur à 0 quand traduit en BOOL ?', 'False', 'True', 'NULL', 1),
+('Quelle valeur a 0 quand traduit en BOOL ?', 'False', 'True', 'NULL', 1),
 
 ('Quel est le numéro du premier indice d''un tableau', '0', '1', 'Les tableaux n''ont pas d''indices', 1)
 

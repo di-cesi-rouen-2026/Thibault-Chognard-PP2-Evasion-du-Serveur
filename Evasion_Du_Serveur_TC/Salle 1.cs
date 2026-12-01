@@ -39,9 +39,9 @@ namespace Evasion_Du_Serveur_TC
                     case "1":
                         if (!GlobalVariable.terminalInspecte)
                         {
-                            MyMethods.RegularWriteLine(StoryText.Get("ApprocheTerminalSalle1", GlobalVariable.heroName));
+                            MyMethods.RegularWriteLine(StoryText.Get("ApprocheTerminalSalle1", GlobalVariable.nomHero));
                             MyMethods.AttendreContinuer();
-                            MyMethods.RegularWriteLine(StoryText.Get("ApprocheTerminalSalle2", GlobalVariable.heroName));
+                            MyMethods.RegularWriteLine(StoryText.Get("ApprocheTerminalSalle2", GlobalVariable.nomHero));
                             MyMethods.AttendreContinuer();
                             MyMethods.RegularWriteLine(StoryText.Get("ApprocheTerminalSalle3"));
                             MyMethods.AttendreContinuer();
@@ -54,7 +54,7 @@ namespace Evasion_Du_Serveur_TC
                         else if (!GlobalVariable.finiEnigmesSalle1)
                         {
 
-                            MyMethods.RegularWriteLine(StoryText.Get("LectureEnigmeSalle1", GlobalVariable.heroName));
+                            MyMethods.RegularWriteLine(StoryText.Get("LectureEnigmeSalle1", GlobalVariable.nomHero));
                             MyMethods.AttendreContinuer();
                             QuestionMethods.CycleQuestions(1);
                             GlobalVariable.finiEnigmesSalle1 = true;
@@ -66,7 +66,7 @@ namespace Evasion_Du_Serveur_TC
                         GlobalVariable.inventaireHero.Add("Hache");
                         GlobalVariable.menuSalle1.Remove("2");
                         GlobalVariable.preventionSortieSalle1 = "";
-                        MyMethods.RegularWriteLine(StoryText.Get("CasierFouiller", GlobalVariable.heroName));
+                        MyMethods.RegularWriteLine(StoryText.Get("CasierFouiller", GlobalVariable.nomHero));
                         MyMethods.AttendreContinuer();
                         break;
                 }

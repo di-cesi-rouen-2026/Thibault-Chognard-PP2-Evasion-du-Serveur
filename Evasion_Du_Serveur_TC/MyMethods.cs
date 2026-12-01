@@ -98,9 +98,9 @@ public class MyMethods
         {
             Console.Clear();
             Console.ForegroundColor = ConsoleColor.DarkRed;
-            MyMethods.FastWriteLine(StoryText.Get("Défaite1", GlobalVariable.heroName));
+            MyMethods.FastWriteLine(StoryText.Get("Défaite1", GlobalVariable.nomHero));
             AttendreContinuer();
-            MyMethods.SlowWriteLine(StoryText.Get("Défaite1.1", GlobalVariable.heroName));
+            MyMethods.SlowWriteLine(StoryText.Get("Défaite1.1", GlobalVariable.nomHero));
             AttendreContinuer();
             Environment.Exit(0);
         }

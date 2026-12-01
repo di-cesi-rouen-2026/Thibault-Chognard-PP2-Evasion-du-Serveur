@@ -75,9 +75,9 @@ internal class Program
 
                     GlobalVariable.dansSalle2 = false;
                     GlobalVariable.dansSalle3 = true;
-                    MyMethods.RegularWriteLine($"{GlobalVariable.heroName} s'approche de la porte maintenant accessible.");
+                    MyMethods.RegularWriteLine($"{GlobalVariable.nomHero} s'approche de la porte maintenant accessible.");
                     MyMethods.AttendreContinuer();
-                    MyMethods.RegularWriteLine($"Ouvrant doucement la porte, {GlobalVariable.heroName} découvre un couloir.");
+                    MyMethods.RegularWriteLine($"Ouvrant doucement la porte, {GlobalVariable.nomHero} découvre un couloir.");
                     MyMethods.RegularWriteLine("Trois portes sont visibles.");
                     MyMethods.RegularWriteLine("La première porte est labellée \"Toilettes\"");
                     MyMethods.RegularWriteLine("La deuxième porte est labellée \"W. Layla\"");
@@ -166,7 +166,7 @@ internal class Program
                                 GlobalVariable.porteOuverteSalle2 = true;
                                 GlobalVariable.finiAvecPC = true;
                                 MyMethods.RegularWriteLine("Le mot de passe est correct !");
-                                MyMethods.RegularWriteLine($"{GlobalVariable.heroName} tente d'ouvrir la porte de la salle.");
+                                MyMethods.RegularWriteLine($"{GlobalVariable.nomHero} tente d'ouvrir la porte de la salle.");
                                 MyMethods.AttendreContinuer();
                                 MyMethods.FastWriteLine("*CLACK*");
                                 MyMethods.RegularWriteLine("La porte est dévérouillée !");
@@ -177,7 +177,7 @@ internal class Program
 
                             case "2":
                                 Console.Clear();
-                                MyMethods.RegularWriteLine($"{GlobalVariable.heroName} lit le bloc-note.");
+                                MyMethods.RegularWriteLine($"{GlobalVariable.nomHero} lit le bloc-note.");
                                 MyMethods.AttendreContinuer();
                                 MyMethods.FastWriteLine(
                                     "\"Select -w\n  les erreurs ne s'éffacEnt\n   elles s'accumulent tandis que les larmeS croissent\n    chaque action A sa conséquence\n     ton esprit a confirmé Mon existence\n       end codE\"");
@@ -233,7 +233,7 @@ internal class Program
                     if (!GlobalVariable.finiAvecSalle3 && !GlobalVariable.parleAvecHommeFou)
                     {
                         GlobalVariable.parleAvecHommeFou = true;
-                        MyMethods.RegularWriteLine($"{GlobalVariable.heroName} tente de parler à l'homme étrange.");
+                        MyMethods.RegularWriteLine($"{GlobalVariable.nomHero} tente de parler à l'homme étrange.");
                         MyMethods.AttendreContinuer();
                         Console.ForegroundColor = ConsoleColor.Red;
                         MyMethods.SlowWriteLine("Ȉ̵̟͍͝l̷̲̹̕ ̷̻͉͊d̵͚̣̀o̴̙͈͌i̶̤͒ṭ̸͎̓ ̵̪́ề̵̪t̵̳͆r̷͔̞̐̽e̷͓̽ ̸͈͔̎p̷͔̤͆͐r̵̥̓̊͜ô̷̘̺c̷̹̓h̴̨̨͌è̸̼.̴͖̾");
@@ -250,7 +250,7 @@ internal class Program
                     }
                     else
                     {
-                        MyMethods.RegularWriteLine($"{GlobalVariable.heroName} tente de parler à l'homme étrange.");
+                        MyMethods.RegularWriteLine($"{GlobalVariable.nomHero} tente de parler à l'homme étrange.");
                         MyMethods.RegularWriteLine("Impossible de tirer plus de lui ...");
 
                     }

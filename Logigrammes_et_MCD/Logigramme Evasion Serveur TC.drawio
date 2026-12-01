@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="p2Imkls2YzhtWSWa2EQ5">
-    <mxGraphModel dx="3265" dy="2450" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1668" dy="1622" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -141,16 +141,16 @@
         <mxCell id="psyzMyEu4hN-ffOX33VZ-35" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Fin" vertex="1">
           <mxGeometry height="50" width="120" x="700" y="870" as="geometry" />
         </mxCell>
-        <mxCell id="psyzMyEu4hN-ffOX33VZ-45" edge="1" parent="1" source="psyzMyEu4hN-ffOX33VZ-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="psyzMyEu4hN-ffOX33VZ-27">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="psyzMyEu4hN-ffOX33VZ-45" edge="1" parent="1" source="psyzMyEu4hN-ffOX33VZ-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="psyzMyEu4hN-ffOX33VZ-44">
+          <mxGeometry relative="1" x="-0.4043" as="geometry">
             <Array as="points">
-              <mxPoint x="590" y="660" />
-              <mxPoint x="414" y="660" />
+              <mxPoint x="590" y="890" />
+              <mxPoint x="414" y="890" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="psyzMyEu4hN-ffOX33VZ-46" connectable="0" parent="psyzMyEu4hN-ffOX33VZ-45" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="2 PV restants ou plus" vertex="1">
-          <mxGeometry relative="1" x="0.0656" y="1" as="geometry">
+          <mxGeometry relative="1" x="-0.3617" y="1" as="geometry">
             <mxPoint y="-1" as="offset" />
           </mxGeometry>
         </mxCell>

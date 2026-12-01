@@ -9,11 +9,11 @@ namespace Evasion_Du_Serveur_TC
         public static void JeuIntro()
         {
             Console.WriteLine("Entrer votre nom :");
-            GlobalVariable.playerName = Console.ReadLine();
-            while (string.IsNullOrWhiteSpace(GlobalVariable.playerName) || string.IsNullOrEmpty(GlobalVariable.playerName) || GlobalVariable.playerName.Length > 16)
+            GlobalVariable.nomJoueur = Console.ReadLine();
+            while (string.IsNullOrWhiteSpace(GlobalVariable.nomJoueur) || string.IsNullOrEmpty(GlobalVariable.nomJoueur) || GlobalVariable.nomJoueur.Length > 16)
             {
                 MyMethods.RegularWriteLine("Entrez un nom adéquat (moins de 16 charactères)");
-                GlobalVariable.playerName = Console.ReadLine();
+                GlobalVariable.nomJoueur = Console.ReadLine();
             }
 
 
@@ -21,20 +21,20 @@ namespace Evasion_Du_Serveur_TC
 
 
             Console.WriteLine("Entrer le nom de votre personnage :");
-            GlobalVariable.heroName = Console.ReadLine();
-            while (string.IsNullOrWhiteSpace(GlobalVariable.heroName) || string.IsNullOrEmpty(GlobalVariable.heroName) || GlobalVariable.heroName.Length > 16)
+            GlobalVariable.nomHero = Console.ReadLine();
+            while (string.IsNullOrWhiteSpace(GlobalVariable.nomHero) || string.IsNullOrEmpty(GlobalVariable.nomHero) || GlobalVariable.nomHero.Length > 16)
             {
                 MyMethods.RegularWriteLine("Entrez un nom adéquat (moins de 16 charactères)");
-                GlobalVariable.heroName = Console.ReadLine();
+                GlobalVariable.nomHero = Console.ReadLine();
             }
 
             Console.Clear();
 
-            MyMethods.RegularWriteLine($"{GlobalVariable.heroName} s'éveille sur une table dans un endroit inattendu.");
+            MyMethods.RegularWriteLine($"{GlobalVariable.nomHero} s'éveille sur une table dans un endroit inattendu.");
             MyMethods.AttendreContinuer();
             MyMethods.RegularWriteLine(StoryText.Get("Intro1"));
             MyMethods.AttendreContinuer();
-            MyMethods.RegularWriteLine(StoryText.Get("Intro2", GlobalVariable.heroName));
+            MyMethods.RegularWriteLine(StoryText.Get("Intro2", GlobalVariable.nomHero));
             MyMethods.AttendreContinuer();
 
         }

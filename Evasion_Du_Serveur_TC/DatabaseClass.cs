@@ -17,8 +17,8 @@ namespace Evasion_Du_Serveur_TC
                 Nom_Hero TEXT NOT NULL,
                 PV_Hero INTEGER NOT NULL,
                 Deja_Perdu_PV INTEGER NOT NULL,
-                Hache_Obtenue INTEGER NOT NULL,
-                Hache_Utilisee INTEGER NOT NULL,
+                Hache_Dans_Inventaire INTEGER NOT NULL,
+                Hache_Utilisees INTEGER NOT NULL,
                 ID_Salle INTEGER NOT NULL,
                 PRIMARY KEY(ID AUTOINCREMENT),
                 UNIQUE(Nom_Joueur),
@@ -77,7 +77,7 @@ namespace Evasion_Du_Serveur_TC
                 ('En C#, si (int a = 9; integer b = 10;), quel est le résultat de (b + a) ?', 'Une erreur, integer n''est pas un type utilisable en C#', '19', '21', 1),
                 ('A quoi sert un SWITCH CASE ?', 'Exécuter différents bouts de code en fonction de la valeur d''une variable', 'Changer de case dans un tableau Excel', 'Le SWITCH CASE n''existe pas', 1),
                 ('Que se passe-t-il si une condition IF est définie sans ELSE', 'La condition IF est testée et le code continue à s''exécuter', 'Le programme plante', 'Le programme tourne à l''infini en cherchant un ELSE', 1),
-                ('Quelle valeur à 0 quand traduit en BOOL ?', 'False', 'True', 'NULL', 1),
+                ('Quelle valeur a 0 quand traduit en BOOL ?', 'False', 'True', 'NULL', 1),
                 ('Quel est le numéro du premier indice d''un tableau', '0', '1', 'Les tableaux n''ont pas d''indices', 1),
                 ('Comment écrire (i = i+1) de façon raccourcie ?', 'i++', 'i+1', 'i>>1' , 1);";
             tableCmd.ExecuteNonQuery();
@@ -146,15 +146,15 @@ namespace Evasion_Du_Serveur_TC
         {
             databaseConnection.Open();
             var tableCmd = databaseConnection.CreateCommand();
-            tableCmd.CommandText = $"INSERT INTO Partie" +
-                                   $"SET (Nom_Joueur, Nom_Hero, PV_Hero, Deja_Perdu_PV, Hache_Obtenue, Hache_Utilisee)" +
-                                   $"VALUES (@NomJoueur, @NomHero,@PV_Hero, @DejaPerduPV, @HacheObtenue, @HacheUtilisee);";
+            tableCmd.CommandText = @$"INSERT INTO Partie
+                                   SET (Nom_Joueur, Nom_Hero, PV_Hero, Deja_Perdu_PV, Hache_Dans_Inventaire, Hache_Utilisees)
+                                   VALUES (@NomJoueur, @NomHero,@PV_Hero, @DejaPerduPV, @HacheDansInventaire, @HacheUtilisees);";
             tableCmd.Parameters.AddWithValue("@NomJoueur", nomJoueur);
             tableCmd.Parameters.AddWithValue("@NomHero", nomHero);
             tableCmd.Parameters.AddWithValue("@PV_Hero", 3);
             tableCmd.Parameters.AddWithValue("@DejaPerduPV", 0);
-            tableCmd.Parameters.AddWithValue("@HacheObtenue", 0);
-            tableCmd.Parameters.AddWithValue("@HacheUtilisee", 0);
+            tableCmd.Parameters.AddWithValue("@HacheDansInventaire", 0);
+            tableCmd.Parameters.AddWithValue("@HacheUtilisees", 0);
 
             tableCmd.ExecuteNonQuery();
             databaseConnection.Close();
@@ -192,7 +192,7 @@ namespace Evasion_Du_Serveur_TC
                         listeObjetDansTable = ligneDeLaTable;
                     }
                     databaseConnection.Close();
-                    GlobalVariable.heroName = listeObjetDansTable["Nom_Hero"].ToString();
+                    GlobalVariable.nomHero = listeObjetDansTable["Nom_Hero"].ToString();
                     GlobalVariable.pvRestant = Convert.ToInt32(listeObjetDansTable["PV_Hero"]);
                     GlobalVariable.dejaPerduPV = MyMethods.ChangerIntEnBool(Convert.ToInt32(listeObjetDansTable["Deja_Perdu_PV"]));
                     GlobalVariable.salleActuelle = (Convert.ToInt32(listeObjetDansTable["ID_Salle"]));

@@ -12,8 +12,8 @@ namespace Evasion_Du_Serveur_TC
 
             List<string> colonneDeGauche = new List<string>
             {
-            GlobalVariable.heroName,
-            DatabaseClass.ObtainRoomName(),
+            $"Nom : {GlobalVariable.nomHero}",
+            $"Salle : {DatabaseClass.ObtainRoomName()}",
             BarreDeVie()
             };
             List<string> colonneDeDroite = new();
@@ -29,7 +29,7 @@ namespace Evasion_Du_Serveur_TC
                 colonneDeDroite.Add("");
             }
 
-            int largeurTotalBoite = 60;
+            int largeurTotalBoite = 40;
             string largeurBoiteASCII = "";
             for(int i = 0; i < largeurTotalBoite; i++)
             {
@@ -61,7 +61,7 @@ namespace Evasion_Du_Serveur_TC
             {
                 return "";
             }
-            string barreDeVie = "";
+            string barreDeVie = "Vie : ";
             string coeurEntier = "♥ ";
             string coeurBrise = "✕ ";
 
@@ -82,19 +82,19 @@ namespace Evasion_Du_Serveur_TC
             {
                 GlobalVariable.dejaPerduPV = true;
                 Console.Clear();
-                MyMethods.RegularWriteLine(StoryText.Get("PrendreDegat1", GlobalVariable.heroName));
+                MyMethods.RegularWriteLine(StoryText.Get("PrendreDegat1", GlobalVariable.nomHero));
                 MyMethods.AttendreContinuer();
             }
             else if (GlobalVariable.pvRestant > 1)
             {
                 Console.Clear();
-                MyMethods.RegularWriteLine(StoryText.Get("PrendreDegat2", GlobalVariable.heroName));
+                MyMethods.RegularWriteLine(StoryText.Get("PrendreDegat2", GlobalVariable.nomHero));
                 MyMethods.AttendreContinuer();
             }
             else
             {
                 Console.Clear();
-                MyMethods.RegularWriteLine(StoryText.Get("PrendreDegat3", GlobalVariable.heroName));
+                MyMethods.RegularWriteLine(StoryText.Get("PrendreDegat3", GlobalVariable.nomHero));
                 MyMethods.AttendreContinuer();
             }
             ModifierPV(-1);

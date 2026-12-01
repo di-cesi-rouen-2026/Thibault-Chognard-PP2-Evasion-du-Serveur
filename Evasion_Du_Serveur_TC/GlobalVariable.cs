@@ -7,11 +7,11 @@ namespace Evasion_Du_Serveur_TC
     internal class GlobalVariable
     {
         public static Random rand = new Random();
-        public static string playerName = "";
+        public static string nomJoueur = "";
         public static int pvRestant = 3;
         public static bool dejaPerduPV = false;
         public static int hacheUtilisees = 0;
-        public static string heroName = "";
+        public static string nomHero = "";
         public static List<string> inventaireHero = new();
         public static int salleActuelle = 1;
 

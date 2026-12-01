@@ -66,7 +66,7 @@ namespace Evasion_Du_Serveur_TC
                 "Une mauvaise réponse pourrait être fatale.\n" +
                 "{0} décide de tenter sa chance et frappe la machine avec une hache !\n" +
                 "Une méthode basse mais étonnament efficace ! La machine glitche et compte la question comme réussie !\n" +
-                "La hache utilisée rend l'âme après tant de violence, cela dit\n",
+                "La hache utilisée rend l'âme après tant de violence, cela dit.\n",
 
             ["Défaite1"] = "\"AHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHA" +
                 "AHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHA" +
@@ -76,6 +76,8 @@ namespace Evasion_Du_Serveur_TC
         };
 
         public static string Get(string cle, params object[] args)
-            => string.Format(textes[cle], args);
+        {
+            return string.Format(textes[cle], args);
+        }
     }
 }
