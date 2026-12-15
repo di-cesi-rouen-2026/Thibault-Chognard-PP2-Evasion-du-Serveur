@@ -52,6 +52,14 @@ namespace Evasion_Du_Serveur_TC
                             GlobalVariable.finiEnigmesSalle2 = true;
                             GlobalVariable.menuSalle2["1"] = "Sortir de la salle";
                         }
+                        else
+                        {
+                            Console.Clear();
+                            MyMethods.RegularWriteLine(StoryText.Get("TransitionSalle2EtSalle3", GlobalVariable.nomHero));
+                            MyMethods.AttendreContinuer();
+                            GlobalVariable.salleActuelle = 3;
+                            break;
+                        }
                         break;
                     case "2":
                         Console.Clear();

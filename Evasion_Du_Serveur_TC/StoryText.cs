@@ -78,7 +78,11 @@ namespace Evasion_Du_Serveur_TC
                 "{0} pense aux prochaines énigmes quand un son désagréable rempli la pièce.\n" +
                 "C'est distrayant, mais il va falloir faire avec ...",
 
-
+            ["TransitionSalle2EtSalle3"] = "Le son disparait après avoir répondu à la dernière question.\n" +
+                "La porte de sortie s'ouvre, invitant {0} à la traverser.\n" +
+                "Elle mène à l'extérieur, sur le jardin intérieur du datacenter du CESI. L'air est froid, la lune est pleine.\n" +
+                "{0} remarque que la végétation est sauvage et mal entretenue comme si l'endroit avait été abandonné depuis longtemps.\n" +
+                "Au milieu de la cours se situe un autre terminal.",
 
 
             ["FontaineAEau"] = "Une fontaine à eau se tient dans un coin de la salle, sa bombonne pas encore vide.\n" +
