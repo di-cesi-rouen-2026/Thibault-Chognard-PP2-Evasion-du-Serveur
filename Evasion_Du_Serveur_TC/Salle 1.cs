@@ -64,7 +64,24 @@ namespace Evasion_Du_Serveur_TC
                             GlobalVariable.menuSalle1["1"] = "Sortir de la salle";
                             break;
                         }
-                        break;
+                        else
+                        {
+                            if (GlobalVariable.inventaireHero.Count == 0 && GlobalVariable.hacheUtilisees == 0)
+                            {
+                                MyMethods.FastWriteLine("Cette action est irréversible. Est-vous sûr de vouloir quitter la salle ?");
+                                MyMethods.RegularWriteLine("1. Sortir   2. Ne pas sortir tout de suite");
+                                GlobalVariable.preventionSortieSalle1 = Console.ReadLine();
+                            }
+                            if (GlobalVariable.preventionSortieSalle1 == "2")
+                            {
+                                break;
+                            }
+                            MyMethods.RegularWriteLine(StoryText.Get("TransitionSalle1EtSalle2", GlobalVariable.nomHero));
+                            MyMethods.AttendreContinuer();
+                            GlobalVariable.salleActuelle = 2;
+                            GlobalVariable.pvRestant += 1;
+                            break;
+                        }
                     case "2":
                         GlobalVariable.inventaireHero.Add("Hache");
                         GlobalVariable.menuSalle1.Remove("2");
@@ -73,26 +90,7 @@ namespace Evasion_Du_Serveur_TC
                         MyMethods.AttendreContinuer();
                         break;
                 }
-                    /*
-                    if (!Global.casiersFouilles)
-                    {
-                        TextMethods.FastWriteLine("Cette action est irréversible. Est-vous sûr de vouloir quitter la salle ?");
-                        TextMethods.RegularWriteLine("1. Sortir   2. Ne pas sortir tout de suite");
-                        preventionSortieSalle1 = Console.ReadLine();
-
-                    }
-                    if (Global.preventionSortieSalle1 == "2")
-                    {
-                        break;
-                    }
-                    Console.Clear();
-                    Global.dansSalle1 = false;
-                    Global.dansSalle2 = true;
-                    break;
-                    */
             }
-
-
         }
     }
 }

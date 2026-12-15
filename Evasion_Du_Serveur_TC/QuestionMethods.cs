@@ -68,7 +68,7 @@ namespace Evasion_Du_Serveur_TC
         {
             Console.ForegroundColor = ConsoleColor.DarkRed;
             bool reponseDejaBrouillee = false;
-            int jet = 0;
+            int jet = 1;
             List<string> listeReponses = new();
             listeReponses.Add(questionsDictionnary["Reponse_Correcte"].ToString());
             listeReponses.Add(questionsDictionnary["Reponse_Fausse_1"].ToString());
@@ -81,8 +81,8 @@ namespace Evasion_Du_Serveur_TC
             foreach (string reponse in listeReponses)
             {
                 int index = listeReponses.IndexOf(reponse);
-                jet += Random.Shared.Next(34);
-                if (!reponseDejaBrouillee && Random.Shared.Next(100) < jet)
+                jet += 33;
+                if (!reponseDejaBrouillee && Random.Shared.Next(100) <= jet)
                 {
                     MyMethods.FastWriteLine($"{index + 1}. {MyMethods.CreerTexteGarbage()}\n");
                     indexOfAnswer[index + 1] = reponse;

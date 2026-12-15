@@ -63,6 +63,10 @@ namespace Evasion_Du_Serveur_TC
                 "\"Laisse moi juste réajuster quelques petites choses ...\"\n" +
                 "De nouvelles questions apparaissent, mais quelque chose ne va pas.",
 
+            ["TransitionSalle1EtSalle2"] = "La porte s'ouvre doucement, révélant un couloir.\n" +
+                "Au bout du couloir, {0} découvre une salle visiblement utlisée pour se relaxer.\n" +
+                "Soudainement, un terminal s'allume alors que la porte de sortie se referme.\n" +
+                "Il semble qu'il est loin d'en être fini ...",
 
 
 
