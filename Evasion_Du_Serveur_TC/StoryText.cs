@@ -41,15 +41,15 @@ namespace Evasion_Du_Serveur_TC
                 "Une voix robotique résonne dans la pièce :\n" +
                 "\"喔，哈囉！看到你還活著，我很驚訝。\"",
 
-            ["ApprocheTerminalSalle2"] = "La voix se tait et, en réponse à la confusion visible sur le visage de {0}, reprend quelques secondes plus tard :\n" +
+            ["ApprocheTerminalSalle1.2"] = "La voix se tait et, en réponse à la confusion visible sur le visage de {0}, reprend quelques secondes plus tard :\n" +
                 "\"Oh là, ca va mal ! Tu n'es même plus capable de comprendre autre chose que le français ?\"\n" +
                 "\"Sais tu, au moins, ce que tu fais ici ? Pourquoi tu es enfermé dans cette pièce ?\"",
 
-            ["ApprocheTerminalSalle3"] = "\"Non ? C'est bien la première fois que tu m'apportes une bonne nouvelle !\"\n" +
+            ["ApprocheTerminalSalle1.3"] = "\"Non ? C'est bien la première fois que tu m'apportes une bonne nouvelle !\"\n" +
                 "\"Excellent ! Excellent ! Dans ce cas, je vais te laisser moisir ici encore quelque temps.\"\n" +
                 "\"Tu peux essayer de résoudre les enigmes servant de verrou à cette porte, mais je t'avoue que je doute que tu puisses y arriver dans ton état.\"",
 
-            ["ApprocheTerminalSalle4"] = "\"Ciao, j'ai d'autres rats à exterminer !\"\n" +
+            ["ApprocheTerminalSalle1.4"] = "\"Ciao, j'ai d'autres rats à exterminer !\"\n" +
                 "Le son se coupe et laisse place au silence.",
 
             ["LectureEnigmeSalle1"] = "Le terminal présente une interface simple.\n" +
@@ -58,6 +58,10 @@ namespace Evasion_Du_Serveur_TC
                 "Rien ne semble presser une réponse rapide.\n" +
                 "Mieux vaut prendre son temps pour réfléchir.",
 
+            ["Batch1EnigmeSalle1Fini"] = "Le terminal flashe soudainement de différentes couleurs.\n" +
+                "\"Tu fais encore trop de progrès à mon goût !\"\n" +
+                "\"Laisse moi juste réajuster quelques petites choses ...\"\n" +
+                "De nouvelles questions apparaissent, mais quelque chose ne va pas.",
 
 
 

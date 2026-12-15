@@ -1,5 +1,6 @@
 ﻿namespace Evasion_Du_Serveur_TC;
 
+using System.Linq.Expressions;
 using System.Runtime.InteropServices;
 
 public class MyMethods
@@ -25,7 +26,7 @@ public class MyMethods
             {
                 Console.WriteLine(message[i]);
             }
-            Thread.Sleep(1);
+            Thread.Sleep(10);
         }
         
     }
@@ -44,7 +45,7 @@ public class MyMethods
 
             if (i%2==0)
             {
-                Thread.Sleep(1);
+                Thread.Sleep(10);
             }
             
         }
@@ -67,6 +68,29 @@ public class MyMethods
             
         }
         
+    }
+
+    public static string CreerTexteGarbage()
+    {
+        string texte = "";
+        int longueurReponse = Random.Shared.Next(6, 20);
+        for(int i = 0; i < longueurReponse; i++)
+        {
+            int jet = Random.Shared.Next(100);
+            if (jet < 33)
+            {
+                texte+="░";
+            }
+            else if(jet < 66)
+            {
+                texte+="▒";
+            }
+            else
+            {
+                texte += "▓";
+            }
+        }
+        return texte;
     }
     public static void WriteMenu(Dictionary<string, string> menuItems)
     {

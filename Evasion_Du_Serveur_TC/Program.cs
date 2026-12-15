@@ -3,7 +3,7 @@ using System.Numerics;
 
 internal class Program
 {
-    private static void Main(string[] args)
+    private static void Main()
     {
         Console.OutputEncoding = System.Text.Encoding.Unicode;
         Console.ForegroundColor = ConsoleColor.DarkGreen;

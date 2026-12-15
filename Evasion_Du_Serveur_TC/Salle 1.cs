@@ -41,11 +41,11 @@ namespace Evasion_Du_Serveur_TC
                         {
                             MyMethods.RegularWriteLine(StoryText.Get("ApprocheTerminalSalle1", GlobalVariable.nomHero));
                             MyMethods.AttendreContinuer();
-                            MyMethods.RegularWriteLine(StoryText.Get("ApprocheTerminalSalle2", GlobalVariable.nomHero));
+                            MyMethods.RegularWriteLine(StoryText.Get("ApprocheTerminalSalle1.2", GlobalVariable.nomHero));
                             MyMethods.AttendreContinuer();
-                            MyMethods.RegularWriteLine(StoryText.Get("ApprocheTerminalSalle3"));
+                            MyMethods.RegularWriteLine(StoryText.Get("ApprocheTerminalSalle1.3"));
                             MyMethods.AttendreContinuer();
-                            MyMethods.RegularWriteLine(StoryText.Get("ApprocheTerminalSalle4"));
+                            MyMethods.RegularWriteLine(StoryText.Get("ApprocheTerminalSalle1.4"));
                             MyMethods.AttendreContinuer();
                             GlobalVariable.menuSalle1["1"] = "Tenter de résoudre une énigme";
                             GlobalVariable.terminalInspecte = true;
@@ -57,6 +57,9 @@ namespace Evasion_Du_Serveur_TC
                             MyMethods.RegularWriteLine(StoryText.Get("LectureEnigmeSalle1", GlobalVariable.nomHero));
                             MyMethods.AttendreContinuer();
                             QuestionMethods.CycleQuestions(1);
+                            MyMethods.RegularWriteLine(StoryText.Get("Batch1EnigmeSalle1Fini"));
+                            MyMethods.AttendreContinuer();
+                            QuestionMethods.CycleQuestionsGuardians(1);
                             GlobalVariable.finiEnigmesSalle1 = true;
                             GlobalVariable.menuSalle1["1"] = "Sortir de la salle";
                             break;
