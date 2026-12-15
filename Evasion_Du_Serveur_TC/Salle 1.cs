@@ -37,7 +37,7 @@ namespace Evasion_Du_Serveur_TC
                 switch (choix1)
                 {
                     case "1":
-                        if (!GlobalVariable.terminalInspecte)
+                        if (!GlobalVariable.terminalSalle1Inspecte)
                         {
                             MyMethods.RegularWriteLine(StoryText.Get("ApprocheTerminalSalle1", GlobalVariable.nomHero));
                             MyMethods.AttendreContinuer();
@@ -48,7 +48,7 @@ namespace Evasion_Du_Serveur_TC
                             MyMethods.RegularWriteLine(StoryText.Get("ApprocheTerminalSalle1.4"));
                             MyMethods.AttendreContinuer();
                             GlobalVariable.menuSalle1["1"] = "Tenter de résoudre une énigme";
-                            GlobalVariable.terminalInspecte = true;
+                            GlobalVariable.terminalSalle1Inspecte = true;
                             break;
                         }
                         else if (!GlobalVariable.finiEnigmesSalle1)
@@ -76,10 +76,10 @@ namespace Evasion_Du_Serveur_TC
                             {
                                 break;
                             }
+                            Console.Clear();
                             MyMethods.RegularWriteLine(StoryText.Get("TransitionSalle1EtSalle2", GlobalVariable.nomHero));
                             MyMethods.AttendreContinuer();
                             GlobalVariable.salleActuelle = 2;
-                            GlobalVariable.pvRestant += 1;
                             break;
                         }
                     case "2":

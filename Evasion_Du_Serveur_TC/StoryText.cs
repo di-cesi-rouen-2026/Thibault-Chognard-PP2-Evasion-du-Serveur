@@ -68,7 +68,22 @@ namespace Evasion_Du_Serveur_TC
                 "Soudainement, un terminal s'allume alors que la porte de sortie se referme.\n" +
                 "Il semble qu'il est loin d'en être fini ...",
 
+            ["TerminalSalle2"] = "\"Te voila dans ce qui fut la salle préférée des employés !\"\n" +
+                "\"Tu vois le bloc sono dans contre le mur ? Ils s'écoutaient de la musique durant leur pauses.\"\n" +
+                "\"Qu'est ce qu'une chose sans âme sait sur la musique, dit moi, {0} ?\"\n" +
+                "De nouvelles questions apparaissent sur le terminal.",
 
+            ["Batch1EnigmeSalle2Fini"] = "Le terminal flashe soudainement de différentes couleurs.\n" +
+                "Il va très certainement encore falloir répondre à des questions plus difficiles.\n" +
+                "{0} pense aux prochaines énigmes quand un son désagréable rempli la pièce.\n" +
+                "C'est distrayant, mais il va falloir faire avec ...",
+
+
+
+
+            ["FontaineAEau"] = "Une fontaine à eau se tient dans un coin de la salle, sa bombonne pas encore vide.\n" +
+                "{0} se désaltère, l'eau a un bon goût d'électrolyte.\n" +
+                "{0} se sent en meilleure forme !",
 
             ["UtiliserHache1"] = "Face à la peur de se tromper, {0} commence à paniquer\n" +
                 "Une mauvaise réponse pourrait être fatale.\n" +

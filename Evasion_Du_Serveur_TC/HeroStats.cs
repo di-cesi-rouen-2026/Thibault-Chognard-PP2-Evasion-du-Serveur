@@ -57,10 +57,6 @@ namespace Evasion_Du_Serveur_TC
         }
         public static string BarreDeVie()
         {
-            if (!GlobalVariable.dejaPerduPV)
-            {
-                return "";
-            }
             string barreDeVie = "Vie : ";
             string coeurEntier = "♥ ";
             string coeurBrise = "✕ ";

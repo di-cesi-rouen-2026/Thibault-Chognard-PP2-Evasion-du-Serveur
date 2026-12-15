@@ -1,25 +1,50 @@
 @"INSERT OR IGNORE INTO Salle (Nom_Salle) VALUES ('Bureau'), ('Salle de repos'), ('Cour intérieure'), ('Couloir'), ('Salle des serveurs');
 
 INSERT OR IGNORE INTO Enigmes (Question, Reponse_Correcte, Reponse_Fausse_1, Reponse_Fausse_2, ID_Salle) Values
-('Quel type de donnée permet de stocker des nombres entier ?','Integer', 'String', 'Bool', 1),
-('Que permet une boucle FOR ?','Itérer un bout de code un nombre de fois précis', 'Préciser à quoi sert une partie de code', 'A représenter le nombre 4', 1),
-('Dans lequel de ces cas parle-t-on de concaténation ?', 'Coller ensemble des textes en format string', 'Additionner des nombres', 'Supprimer une base de donnée', 1),
-('Que permet une boucle WHILE ?','Itérer un bout de code un nombre de fois inconnu', 'Faire marcher un bout de code en parallèle à un autre', 'Uniquement rendre des saisies de données incassables', 1),
-('Quelle est la différence entre un type DOUBLE et un type FLOAT', 'Le type double stocke des chiffres à un plus grand degré de précision après la virgule', 'Ils sont identiques', 'Le type float stocke des chiffres à un plus grand degré de précision après la virgule', 1),
-('Quel est le nom entier du type BOOL en francais','Booléen','Booling','Boolvar', 1),
-('En C#, est il nécessaire de préciser le type d''une variable lors de sa déclaration?', 'Oui, c''est nécessaire', 'Non', 'Il n''est possible de déclarer des variables que en Python', 1),
-('Une boucle while(true) s''exécute combien de fois ?','Un nombre infini de fois sans forcer la sortie de la boucle', '1 fois', '4 fois car il y a 4 lettres dans true', 1),
-('Deux conditions IF peuvent elles être imbriquées l''une dans l''autre ?', 'Oui, elles le peuvent', 'Non', 'Uniquement si le language local du système est configuré en Portugais', 1),
-('Quel est le résultat de 17%3 ?', '2', '3', '3.4', 1),
-('En C#, quel opérateur logique représente OU ?', '||', '<>', 'OR', 1),
-('En C#, si (int a = 9; integer b = 10;), quel est le résultat de (b + a) ?', 'Une erreur, integer n''est pas un type utilisable en C#', '19', '21', 1),
-('A quoi sert un SWITCH CASE ?', 'Exécuter différents bouts de code en fonction de la valeur d''une variable', 'Changer de case dans un tableau Excel', 'Le SWITCH CASE n''existe pas', 1),
-('Que se passe-t-il si une condition IF est définie sans ELSE', 'La condition IF est testée et le code continue à s''exécuter', 'Le programme plante', 'Le programme tourne à l''infini en cherchant un ELSE', 1),
-('Quelle valeur a 0 quand traduit en BOOL ?', 'False', 'True', 'NULL', 1),
-('Quel est le numéro du premier indice d''un tableau', '0', '1', 'Les tableaux n''ont pas d''indices', 1)
-('Comment écrire (i = i+1) de façon raccourcie ?', 'i++', 'i+1', 'i>>1' , 1);"
+INSERT OR IGNORE INTO Enigmes (Question, Reponse_Correcte, Reponse_Fausse_1, Reponse_Fausse_2, ID_Salle) Values
+    ('Quel type de donnée permet de stocker des nombres entier ?','Integer', 'String', 'Bool', 1),
+    ('Que permet une boucle FOR ?','Itérer un bout de code un nombre de fois précis', 'Préciser à quoi sert une partie de code', 'A représenter le nombre 4', 1),
+    ('Dans lequel de ces cas parle-t-on de concaténation ?', 'Coller ensemble des textes en format string', 'Additionner des nombres', 'Supprimer une base de donnée', 1),
+    ('Que permet une boucle WHILE ?','Itérer un bout de code un nombre de fois inconnu', 'Faire marcher un bout de code en parallèle à un autre', 'Uniquement rendre des saisies de données incassables', 1),
+    ('Quelle est la différence entre un type DOUBLE et un type FLOAT', 'Le type double stocke des chiffres à un plus grand degré de précision après la virgule', 'Ils sont identiques', 'Le type float stocke des chiffres à un plus grand degré de précision après la virgule', 1),
+    ('Quel est le nom entier du type BOOL en francais','Booléen','Booling','Boolvar', 1),
+    ('En C#, est il nécessaire de préciser le type d''une variable lors de sa déclaration?', 'Oui, c''est nécessaire', 'Non', 'Il n''est possible de déclarer des variables que en Python', 1),
+    ('Une boucle while(true) s''exécute combien de fois ?','Un nombre infini de fois sans forcer la sortie de la boucle', '1 fois', '4 fois car il y a 4 lettres dans true', 1),
+    ('Deux conditions IF peuvent elles être imbriquées l''une dans l''autre ?', 'Oui, elles le peuvent', 'Non', 'Uniquement si le language local du système est configuré en Portugais', 1),
+    ('Quel est le résultat de 17%3 ?', '2', '3', '3.4', 1),
+    ('En C#, quel opérateur logique représente OU ?', '||', '<>', 'OR', 1),
+    ('En C#, si (int a = 9; integer b = 10;), quel est le résultat de (b + a) ?', 'Une erreur, integer n''est pas un type utilisable en C#', '19', '21', 1),
+    ('A quoi sert un SWITCH CASE ?', 'Exécuter différents bouts de code en fonction de la valeur d''une variable', 'Changer de case dans un tableau Excel', 'Le SWITCH CASE n''existe pas', 1),
+    ('Que se passe-t-il si une condition IF est définie sans ELSE', 'La condition IF est testée et le code continue à s''exécuter', 'Le programme plante', 'Le programme tourne à l''infini en cherchant un ELSE', 1),
+    ('Quelle valeur a 0 quand traduit en BOOL ?', 'False', 'True', 'NULL', 1),
+    ('Quel est le numéro du premier indice d''un tableau', '0', '1', 'Les tableaux n''ont pas d''indices', 1),
+    ('Comment écrire (i = i+1) de façon raccourcie ?', 'i++', 'i+1', 'i>>1' , 1),
 
-INSERT OR IGNORE INTO Enigmes_Guardians (Question, Reponse_Correcte, Reponse_Fausse_1, Reponse_Fausse_2, ID_Salle) VALUES
+    ('Lequel de ces instruments est un ''Instrument à vent'' ?', 'Trompette', 'Guitare', 'Harpe laser', 2),
+    ('Combien de musiciens composent un quatuor ?', 'Quatre', 'Seize', 'Quarante', 2),
+    ('Comment s''appelle chanter sans accompagnement instrumental ?', 'A capella', 'A piccante', 'Arrivederci', 2),
+    ('Qu''est ce qu''un solo dans une chanson ?', 'Quand un instrument prend le devant sur les autres', 'Une oeuvre n''utilisant qu''un seul instrument', 'Une chanson arrivant au numéro 1 des chartes', 2),
+    ('Qu''est ce qu''une note de musique ?', 'Un son avec une hauteur précise', 'Une quantification de la qualité d''une chanson donnée par les critiques musicaux', 'Le cout de production d''un album', 2),
+    ('Laquelle de ces trois notes n''existe pas ?', 'Ja', 'Fa', 'La', 2),
+    ('Lequel de ces trois formats de fichier peut traduire du son ?', 'mp3', 'txt', 'dds', 2),
+    ('Lequel de ces formats de fichier permet d''enregistrer des instructions musicales ?', 'midi', 'jpg', 'webp', 2),
+    ('Quel nom désigne de manière générale les instruments qui créent des sons à partir de signaux électriques ?', 'Synthétiseur', 'Moog', 'Multimètre', 2),
+    ('Lequel de ces instruments est un ''Instrument à corde'' ?', 'Guitare', 'Tambour', 'Triangle', 2),
+    ('Une basse est-elle une guitare ?', 'Oui, une basse est une guitare', 'Non, ce sont des instruments complètement différents', 'Ca dépend du nombre de cordes', 2),
+    ('Qu''est que l''autotune ?', 'Un logiciel permettant d''ajuster la hauteur de sons dans une chanson', 'Une chanson qui est assurée de faire plein de sous à son créateur', 'une technique vocale pour toujours sonner juste', 2),
+    ('Lequel de ces instruments est un ''Instrument à percussion'' ?', 'Batterie', 'Didjeridoo', 'Violon', 2),
+    ('D''ou vient le son d''une guitare électrique ?', 'Les vibrations des cordes sont détectées et transformées en un signal électrique transmis à un amplificateur', 'Les cordes sont électrifiées, ce qui produit le son caractéristique', 'Le principe est le même qu''une guitare acoustique, le son vient de la caisse de résonnance, les cordes en métal font la différence de son entre les deux instruments', 2),
+    ('Qu''est ce que la musique électronique ?', 'Un genre de musique incorporant des sons créés à partir d''appareils électroniques', 'C''est la musique créée par IA', 'Des chansons faites pour bercer les robots', 2),
+    ('Dans un séquenceur ou un lecteur musical, à quoi sert la fonction Boucle ?', 'Répéter automatiquement un passage ou une liste de lecture', 'Supprimer définitivement la piste audio', 'Lier deux pistes pour toujours être jouées l''une après l''autre', 2),
+    ('Quelle unité mesure couramment le débit d''un flux audio compressé ?', 'kbps', 'ppm', 'bpm', 2),
+    ('Sur une plateforme de streaming de chansons en ligne, que fait ce qui est communément référé en tant qu''Algorithme ? ', 'Analyser vos écoutes et proposer des chansons et artistes qui pourrait vous plaire', 'Précharger les chansons arrivant dans la playlist afin de ne pas avoir de pause entre les pistes', 'Empêcher les comptes sous contrôle parental d''écouter des chansons vulgaires ou choquantes', 2),
+    ('Comment s''appelle la technique de séparer différents sons ou instruments d''une même chanson sur plusieurs pistes ?', 'Le multipiste', 'Le croisé-chemin', 'Le trifecta', 2),
+    ('Que sont les canaux en audio ?', 'Les signaux sonores indépendants contenus dans un fichier', 'Les systèmes de création de musique sur ordinateur', 'Les librairies de sons libres de droit', 2)
+
+
+    ;
+
+ INSERT OR IGNORE INTO Enigmes_Guardians (Question, Reponse_Correcte, Reponse_Fausse_1, Reponse_Fausse_2, ID_Salle) VALUES
     ('Que fait l''instruction break à l''intérieur d''une boucle ?', 'Elle interrompt immédiatement la boucle en cours', 'Elle recommence l''itération courante depuis le début', 'Elle met le programme en pause pendant une seconde', 1),
     ('Que fait l''instruction continue à l''intérieur d''une boucle ?', 'Elle passe directement à l''itération suivante', 'Elle quitte définitivement la boucle', 'Elle relance le programme depuis la première ligne', 1),
     ('Quel est le résultat de l''expression (true && false) || true en logique booléenne ?', 'true', 'false', 'Une erreur de compilation', 1),
@@ -34,4 +59,21 @@ INSERT OR IGNORE INTO Enigmes_Guardians (Question, Reponse_Correcte, Reponse_Fau
     ('Dans une structure switch, à quoi sert le bloc default ?', 'Exécuter un traitement si aucun cas (case) ne correspond', 'Initialiser la variable évaluée à zéro', 'Forcer l''exécution de tous les cas précédents', 1),
     ('Quel est le résultat de !(5 > 10) ?', 'true', 'false', '5', 1),
     ('Qu''est-ce que la portée (scope) d''une variable ?', 'La zone du code où la variable est accessible et utilisable', 'La taille maximale en octets que la variable peut occuper', 'La vitesse d''exécution de la variable dans le processeur', 1),
-    ('En C#, quel type numérique est le plus adapté pour stocker un montant monétaire précis ?', 'decimal', 'float', 'sbyte', 1);
+    ('En C#, quel type numérique est le plus adapté pour stocker un montant monétaire précis ?', 'decimal', 'float', 'sbyte', 1),
+
+    ('Qu''est ce qu''un tempo ?', 'La vitesse globale d''une musique', 'Un instrument à percussion', 'Une signature rythmique', 2),
+    ('Qu''est ce qu''un riff en musique ?', 'Une courte progression répétée dans une chanson servant à accrocher l''écouteur ou supporter un solo', 'Une erreur d''enregistrement laissée sur le produit fini', 'Une sorte de logiciel permettant de nettoyer une piste audio de tout bruits et temps morts', 2),
+    ('Quelle différence distingue principalement une guitare basse électrique d''une guitare électrique standard ?', 'Elle est accordée une octave plus bas et joue généralement un rôle rythmique et harmonique grave', 'Elle fonctionne uniquement avec des cordes en nylon et sans amplificateur', 'Elle possède obligatoirement 12 cordes accordées à l''unisson', 2),
+    ('En musique, que désigne le terme « BPM » ?', 'Le nombre de battements par minute qui mesure le tempo', 'La bande passante maximale d''un câble audio', 'Le niveau de compression d''un fichier MP3', 2),
+    ('Quelle est la différence fondamentale entre un fichier WAV et un fichier MP3 ?', 'Le WAV est généralement non compressé tandis que le MP3 utilise une compression avec perte', 'Le MP3 ne peut contenir que des instruments à vent, contrairement au WAV', 'Le WAV est un format d''image vectorielle et le MP3 un format de partition', 2),
+    ('Dans un synthétiseur soustractif, à quoi sert un filtre ?', 'Atténuer certaines fréquences du signal sonore pour sculpter le timbre', 'Transformer un fichier MIDI en partition imprimable', 'Accorder automatiquement l''instrument sur la gamme de Do majeur', 2),
+    ('Qu''est-ce que la stéréophonie (son stéréo) en audio ?', 'La diffusion ou l''enregistrement sur deux canaux distincts pour créer une spatialisation', 'La lecture d''un morceau à double vitesse sans changer la hauteur', 'L''enregistrement d''une seule voix sans aucun effet', 2),
+    ('Pourquoi un signal MIDI n''est-il pas un enregistrement audio en soi ?', 'Il ne transporte que des instructions interprétées ensuite par un synthétiseur ou un sampleur', 'Il ne peut être lu que sur une cassette analogique', 'Il compresse la voix humaine en retirant les consonnes', 2),
+    ('En informatique audio, qu''appelle-t-on la Latence ?', 'Le délai entre une action et la perception du son qui en résulte', 'La résolution d''affichage de la fenêtre d''un logiciel', 'La capacité maximale d''un disque dur externe', 2),
+    ('Quel est le rôle d''un compresseur audio dans le mixage ?', 'Réduire l''écart entre les passages les plus forts et les plus faibles d''un signal', 'Supprimer tous les bruits de fond en remplaçant les silences par des notes', 'Convertir un fichier stéréo en fichier texte', 2),
+    ('Que signifie le Crescendo sur une partition ?', 'L''augmentation progressive de l''intensité sonore', 'Jouer de plus en plus lentement jusqu''à l''arrêt', 'Jouer chaque note de manière très courte et détachée', 2),
+    ('En audio numérique, que représente la profondeur de bits?', 'La précision de mesure de l''amplitude de chaque échantillon (liée à la dynamique et au bruit de fond)', 'Le nombre de pistes musicales pouvant être lues simultanément', 'La fréquence de rafraîchissement de l''écran d''ordinateur', 2),
+    ('Quelle est la différence entre la hauteur d''un son et son intensité ?', 'La hauteur dépend de la fréquence, tandis que l''intensité correspond au niveau sonore', 'L''intensité correspond au nom de la note et la hauteur au volume', 'Elles désignent exactement la même propriété physique d''une onde', 2),
+    ('Qu''est-ce qu''un Sample dans la production musicale moderne ?', 'Un court extrait audio enregistré ou découpé pouvant être rejoué, modifié ou déclenché', 'Un type de câble reliant deux enceintes passives', 'Une règle grammaticale propre aux paroles de chanson', 2),
+    ('À quoi sert une égalisation (EQ) sur une piste audio ?', 'Ajuster le niveau de différentes bandes de fréquences', 'Changer la langue des menus du logiciel audio', 'Protéger un fichier musical contre la copie', 2)
+    ;"

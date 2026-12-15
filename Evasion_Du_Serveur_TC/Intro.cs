@@ -8,7 +8,7 @@ namespace Evasion_Du_Serveur_TC
     {
         public static void JeuIntro()
         {
-            Console.WriteLine("Entrer votre nom :");
+            Console.WriteLine("Entrer votre nom de joueur:");
             GlobalVariable.nomJoueur = Console.ReadLine();
             while (string.IsNullOrWhiteSpace(GlobalVariable.nomJoueur) || string.IsNullOrEmpty(GlobalVariable.nomJoueur) || GlobalVariable.nomJoueur.Length > 16)
             {

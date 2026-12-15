@@ -1,5 +1,5 @@
 ﻿using Evasion_Du_Serveur_TC;
-using System.Numerics;
+
 
 internal class Program
 {
@@ -17,7 +17,7 @@ internal class Program
 
         Salle_1.JeuSalle1();
 
-
+        Salle_2.JeuSalle2();
 
     }
 }
