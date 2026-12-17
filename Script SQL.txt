@@ -1,6 +1,6 @@
 @"INSERT OR IGNORE INTO Salle (Nom_Salle) VALUES ('Bureau'), ('Salle de repos'), ('Cour intérieure'), ('Couloir'), ('Salle des serveurs');
 
-INSERT OR IGNORE INTO Enigmes (Question, Reponse_Correcte, Reponse_Fausse_1, Reponse_Fausse_2, ID_Salle) Values
+
 INSERT OR IGNORE INTO Enigmes (Question, Reponse_Correcte, Reponse_Fausse_1, Reponse_Fausse_2, ID_Salle) Values
     ('Quel type de donnée permet de stocker des nombres entier ?','Integer', 'String', 'Bool', 1),
     ('Que permet une boucle FOR ?','Itérer un bout de code un nombre de fois précis', 'Préciser à quoi sert une partie de code', 'A représenter le nombre 4', 1),
@@ -39,8 +39,26 @@ INSERT OR IGNORE INTO Enigmes (Question, Reponse_Correcte, Reponse_Fausse_1, Rep
     ('Quelle unité mesure couramment le débit d''un flux audio compressé ?', 'kbps', 'ppm', 'bpm', 2),
     ('Sur une plateforme de streaming de chansons en ligne, que fait ce qui est communément référé en tant qu''Algorithme ? ', 'Analyser vos écoutes et proposer des chansons et artistes qui pourrait vous plaire', 'Précharger les chansons arrivant dans la playlist afin de ne pas avoir de pause entre les pistes', 'Empêcher les comptes sous contrôle parental d''écouter des chansons vulgaires ou choquantes', 2),
     ('Comment s''appelle la technique de séparer différents sons ou instruments d''une même chanson sur plusieurs pistes ?', 'Le multipiste', 'Le croisé-chemin', 'Le trifecta', 2),
-    ('Que sont les canaux en audio ?', 'Les signaux sonores indépendants contenus dans un fichier', 'Les systèmes de création de musique sur ordinateur', 'Les librairies de sons libres de droit', 2)
+    ('Que sont les canaux en audio ?', 'Les signaux sonores indépendants contenus dans un fichier', 'Les systèmes de création de musique sur ordinateur', 'Les librairies de sons libres de droit', 2),
 
+('Quel language informatique partage son nom avec un serpent ?', 'Python', 'Basic', 'Cobra', 3),
+('Quel animal sert de mascotte à Linux ?', 'Un pingouin', 'Une chauve-souris', 'Une baleine', 3),
+('Quel périphérique informatique servant à utiliser un curseur partage son nom avec un petit rongeur ?', 'Une souris', 'Un tapir', 'Un hérisson', 3),
+('Lequel de ces animaux est un bovidé ?', 'Le taureau', 'Le chien', 'Le pic-vert', 3),
+('Lequel de ces animaux est un ongulé ?', 'La biche', 'Le dauphin', 'La moufette', 3),
+('Lequel de ces animaux fait parti de la famille des chats ?', 'La panthère', 'Le panda', 'Le koala', 3),
+('Quelle multinationale de l''informatique utilise une pomme pour son logo ?', 'Apple', 'IBM', 'Samsung', 3),
+('Quel programme de base de donnée utilise une feuille verte comme logo ?', 'MongoDB', 'DBBrowser', 'MySQL', 3),
+('Quel technique de structuration de donnée porte un nom partageant son origine avec des végétaux très communs ?', 'L'arborescence', 'Le buissonnage', 'Le feuilletage', 3),
+('Quel réseau social très connu tient son nom du bruit que font les oiseaux ?', 'Twitter', 'Facebook', 'Snapchat', 3),
+('Quel structure produites par certaines araignées partage son nom avec l'internet ?', 'La toile', 'Le pédipalpe', 'Le tunnel', 3),
+('Quelle classe d'animaux partage son nom anglais avec les défauts rencontrés durant l''utilisation des machines ou de leurs programmes ?', 'Les insectes', 'Les félins', 'Les mammifères', 3),
+('Comment appelle-t-on le cœur d'une structure de données ?', 'La racine', 'Le chat', 'Le jardin', 3),
+('Quel type de programme malveillant se propage d''un ordinateur à un autre via le réseau de manière autonome', 'Un ver', 'Une taupe', 'Un lézard', 3),
+('Quel navigateur incorpore un renard dans son logo ?', 'Firefox', 'Brave', 'Safari', 3),
+('Quel navigateur incorpore un lion dans son logo ?', 'Brave', 'Firefox', 'Opera', 3),
+('Laquelle de ces plantes est une plante grimpante ?', 'Le lierre', 'Le pissenlit', 'Le magnolia', 3),
+('Laquelle de ces trois choses n'est pas une plante', 'Une cèpe', 'Une rose', 'Une orchidée', 3)
 
     ;
 
@@ -75,5 +93,24 @@ INSERT OR IGNORE INTO Enigmes (Question, Reponse_Correcte, Reponse_Fausse_1, Rep
     ('En audio numérique, que représente la profondeur de bits?', 'La précision de mesure de l''amplitude de chaque échantillon (liée à la dynamique et au bruit de fond)', 'Le nombre de pistes musicales pouvant être lues simultanément', 'La fréquence de rafraîchissement de l''écran d''ordinateur', 2),
     ('Quelle est la différence entre la hauteur d''un son et son intensité ?', 'La hauteur dépend de la fréquence, tandis que l''intensité correspond au niveau sonore', 'L''intensité correspond au nom de la note et la hauteur au volume', 'Elles désignent exactement la même propriété physique d''une onde', 2),
     ('Qu''est-ce qu''un Sample dans la production musicale moderne ?', 'Un court extrait audio enregistré ou découpé pouvant être rejoué, modifié ou déclenché', 'Un type de câble reliant deux enceintes passives', 'Une règle grammaticale propre aux paroles de chanson', 2),
-    ('À quoi sert une égalisation (EQ) sur une piste audio ?', 'Ajuster le niveau de différentes bandes de fréquences', 'Changer la langue des menus du logiciel audio', 'Protéger un fichier musical contre la copie', 2)
+    ('À quoi sert une égalisation (EQ) sur une piste audio ?', 'Ajuster le niveau de différentes bandes de fréquences', 'Changer la langue des menus du logiciel audio', 'Protéger un fichier musical contre la copie', 2),
+
+('Quel animal est célèbre dans la méthode du « canard en plastique » (rubber duck debugging) utilisée par les développeurs pour repérer un bug ?', 'Le canard', 'Le castor', 'Le caméléon', 3),
+('En algorithmique, quelle structure de données arborescente utilise deux couleurs inspirées de la nature pour rester équilibrée ?', 'L''arbre rouge-noir', 'L''arbre écorce-sève', 'L''arbre feuille-racine', 3),
+('En intelligence artificielle et optimisation, quel mécanisme s''inspire du déplacement collectif d''un banc d''oiseaux ou d''un essaim ?', 'L''optimisation par essaim particulaire', 'Le tri par dormance', 'La compilation par migration', 3),
+('Quel mammifère marin utilise l''écholocation pour se repérer, un principe proche du sonar dans la détection de signaux ?', 'Le dauphin', 'Le dugong', 'L''otarie à crinière', 3),
+('Parmi ces végétaux, lequel est un gymnosperme (à graines non enfermées dans un fruit) plutôt qu''un angiosperme ?', 'Le pin sylvestre', 'Le pommier', 'Le coquelicot', 3),
+('À quel ordre de mammifères appartiennent les chauves-souris, les seuls mammifères capables d''un vol actif soutenu ?', 'Les chiroptères', 'Les marsupiaux', 'Les ongulés', 3),
+('En gestion de projets logiciels, qu''appelle-t-on un « arbre de dépendances » ?', 'La représentation hiérarchique des bibliothèques et paquets dont dépend un programme', 'La liste des fichiers supprimés lors d''une compilation', 'Le schéma physique des câbles réseau d''un bâtiment', 3),
+('En botanique, quel tissu conducteur transporte principalement la sève brute (eau et sels minéraux) des racines vers les feuilles ?', 'Le xylème', 'Le phloème', 'L''épiderme', 3),
+('En programmation orientée objet, que désigne la redéfinition (override) d''une méthode héritée d''une classe parente ?', 'Fournir une nouvelle implémentation dans une classe enfant pour la même signature de méthode', 'Supprimer définitivement la classe parente du programme', 'Transformer automatiquement une variable entière en chaîne de caractères', 3),
+('Quel animal australien est un monotrème, c''est-à-dire un mammifère qui pond des œufs ?', 'L''ornithorynque', 'Le koala', 'Le diable de Tasmanie', 3),
+('Dans un arbre binaire de recherche (ABR), quelle règle organise généralement les valeurs autour d''un nœud ?', 'Les clés plus petites sont à gauche et les plus grandes à droite', 'Chaque nœud doit avoir exactement trois enfants', 'La racine contient toujours la somme de toutes les feuilles', 3),
+('Pourquoi les champignons (comme le cèpe) ne sont-ils plus classés parmi les plantes en classification moderne ?', 'Ils forment un règne distinct (Fungi) et ne pratiquent pas la photosynthèse', 'Ils se reproduisent uniquement par graines à fleurs', 'Ils possèdent un système nerveux central et des muscles', 3),
+('En sécurité informatique, qu''est-ce qui distingue principalement un « ver » (worm) d''un virus classique ?', 'Il peut se propager de manière autonome sur le réseau sans nécessiter d''infecter un fichier hôte', 'Il n''agit que sur les cartes graphiques', 'Il corrige automatiquement les failles d''un système', 3),
+('En écologie, qu''appelle-t-on la « niche écologique » d''une espèce ?', 'L''ensemble de son rôle fonctionnel, de ses ressources et de ses interactions dans l''écosystème', 'Uniquement l''arbre dans lequel l''animal fait son nid', 'La vitesse maximale de déplacement d''une population', 3),
+('En algorithmique sur les graphes et les arbres, que fait un parcours en profondeur (DFS) ?', 'Il explore une branche jusqu''à son extrémité avant de revenir en arrière (backtracking)', 'Il visite tous les nœuds niveau par niveau en partant de la racine', 'Il trie les valeurs d''un tableau par ordre alphabétique', 3),
+('En biologie végétale, qu''est-ce que la polyploïdie, fréquente chez certaines plantes cultivées comme le blé ?', 'La possession de plus de deux jeux complets de chromosomes', 'L''absence totale de chlorophylle dans les tiges', 'La germination des graines uniquement en hiver', 3),
+('En réseau informatique, quel système associe un nom de domaine lisible (souvent inspiré d''un animal, d''une plante ou d''une marque) à une adresse IP ?', 'Le DNS', 'Le CSS', 'Le JSON', 3),
+('Lequel de ces animaux est un arthropode doté d''un exosquelette et de pattes articulées ?', 'La mante religieuse', 'La salamandre', 'L''escargot de Bourgogne', 3)
     ;"
