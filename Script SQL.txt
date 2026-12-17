@@ -60,6 +60,29 @@ INSERT OR IGNORE INTO Enigmes (Question, Reponse_Correcte, Reponse_Fausse_1, Rep
 ('Laquelle de ces plantes est une plante grimpante ?', 'Le lierre', 'Le pissenlit', 'Le magnolia', 3),
 ('Laquelle de ces trois choses n'est pas une plante', 'Une cèpe', 'Une rose', 'Une orchidée', 3)
 
+('Que signifie PC ?', 'Personal Computer', 'Physical Calculator', 'Premium Congregator', 4),
+('Que signifie RAM ?', 'Random Access Memory', 'Real Access Media', 'Reverted Access Multiple', 4),
+('Que signifie ROM ?', 'Read Only Memory', 'Real Order Media', 'Rim Ordinate Manual', 4),
+('Qu''est ce qu''un firewall ?', 'Un pare-feu', 'Une box internet', 'Une clé USB', 4),
+('Que signifie USB ?', 'Universal Serial Bus', 'United States of Bureautique', 'Unauthorized Selected Business', 4),
+('Qu''est ce qu''un HDD ?', 'Hard Disk Drive', 'Hard Drive Divinity', 'Handle Direct Divert', 4),
+('Qu''est ce qu''un SSD ?', 'Solid State Drive', 'Selected Similar Disk', 'Simulated Sand Divider', 4),
+('Qu''est ce qu''un OS ?', 'Operating System', 'Original Sim', 'Ordinated Selector', 4),
+('Que signifie ''Prendre un screenshot'' ?', 'Prendre une photo interne de ce qui est affiché sur un écran', 'Allumer un moniteur de PC', 'Enregistrer un fichier texte', 4),
+('Qu''est ce qu''un livestream ?', 'Un flux vidéo en direct', 'Un système de watercooling sur un PC', 'Un système d'exploitation', 4),
+('Que signifie SQL ?', 'Structured Query Language', 'Significant Quality Library', 'Sublimated Quantum Legacy', 4),
+('Qu'est ce que le CRUD dans le cadre d'une base de donnée ?', 'Toutes les fonctions permettant de créer, modifier, lire et supprimer des données', 'Un diagramme d'action', 'L'ensemble des cardinalités reliant les tables de la base de donnée', 4),
+('Que signifie IDE ?', 'Integrated Development Environment', 'Initial Dev Engineering', 'Integral Debugging Editor', 4),
+('Que fait une jointure FULL OUTER en SQL ?', 'Elle joint toutes les données de deux table, même en présence de donnée NULL', 'Elle joint avec l'entièreté d'une des deux tables choisies', 'Elle joint uniquement sur les donnée répétées sur les deux tables', 4),
+('Que signifie PDF ?', 'Portable Document Format', 'Polyvalent Digital File', 'Pan-Divided Folder', 4),
+('Comment s''appelle un cheval de Troie en anglais ?', 'Trojan Horse', 'Troy''s Horse', 'Troie Virus', 4),
+('Comment s''appelle l''interrupteur permettant d''arrêter immédiatement une machine en cas d''urgence ?', 'Killswitch', 'End Button', 'Hard Reset', 4),
+('Comment s''appelle le type PILE en anglais ?', 'Stack', 'Pile', 'Slot', 4),
+('Que signifie PNG ?', 'Portable Network Graphics', 'Physical Noted Gimmick', 'Panasonic New Graphmode', 4),
+('', '', '', '', 4),
+('', '', '', '', 4),
+
+
     ;
 
  INSERT OR IGNORE INTO Enigmes_Guardians (Question, Reponse_Correcte, Reponse_Fausse_1, Reponse_Fausse_2, ID_Salle) VALUES
