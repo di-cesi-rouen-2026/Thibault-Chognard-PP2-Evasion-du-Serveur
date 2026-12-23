@@ -33,5 +33,15 @@ namespace Evasion_Du_Serveur_TC
         };
         public static bool terminalSalle2Inspecte = false;
         public static bool finiEnigmesSalle2 = false;
+
+
+        public static Dictionary<string, string> menuSalle3 = new Dictionary<string, string>
+        {
+            ["1"] = "S'approcher du terminal",
+            ["2"] = "Fouiller la cour"
+        };
+        public static bool secondeHacheObtenue = false;
+        public static bool terminalSalle3Inspecte = false;
+        public static bool finiEnigmesSalle3 = false;
     }
 }

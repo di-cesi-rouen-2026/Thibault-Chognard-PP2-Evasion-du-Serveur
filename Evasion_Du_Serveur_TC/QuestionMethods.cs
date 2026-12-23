@@ -118,7 +118,7 @@ namespace Evasion_Du_Serveur_TC
         {
             int compteurEnigmesFinie = 0;
             List<int> questionsDejaUtilise = new();
-            while (compteurEnigmesFinie < 5)
+            while (compteurEnigmesFinie < (5 + numeroSalle))
             {
                 Console.Clear();
                 Dictionary<string, object> nouvelleQuestion = DatabaseClass.ObtainRandomQuestion(numeroSalle);
@@ -126,7 +126,7 @@ namespace Evasion_Du_Serveur_TC
                 {
                     nouvelleQuestion = DatabaseClass.ObtainRandomQuestion(numeroSalle);
                 }
-                MyMethods.FastWriteLine($"Question {compteurEnigmesFinie + 1}/5");
+                MyMethods.FastWriteLine($"Question {compteurEnigmesFinie + 1}/{5 + numeroSalle}");
                 HandleQuestion(nouvelleQuestion);
                 questionsDejaUtilise.Add(Convert.ToInt32(nouvelleQuestion["ID"]));
                 compteurEnigmesFinie++;
@@ -136,7 +136,7 @@ namespace Evasion_Du_Serveur_TC
         {
             int compteurEnigmesFinie = 0;
             List<int> questionsDejaUtilise = new();
-            while (compteurEnigmesFinie < 3)
+            while (compteurEnigmesFinie < 5)
             {
                 Console.Clear();
                 Dictionary<string, object> nouvelleQuestion = DatabaseClass.ObtainRandomQuestionGuardians(numeroSalle);
@@ -144,7 +144,7 @@ namespace Evasion_Du_Serveur_TC
                 {
                     nouvelleQuestion = DatabaseClass.ObtainRandomQuestionGuardians(numeroSalle);
                 }
-                MyMethods.FastWriteLine($"Question {compteurEnigmesFinie + 1}/3");
+                MyMethods.FastWriteLine($"Question {compteurEnigmesFinie + 1}/5");
                 HandleQuestionGuardian(nouvelleQuestion);
                 questionsDejaUtilise.Add(Convert.ToInt32(nouvelleQuestion["ID"]));
                 compteurEnigmesFinie++;

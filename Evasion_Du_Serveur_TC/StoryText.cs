@@ -84,6 +84,45 @@ namespace Evasion_Du_Serveur_TC
                 "{0} remarque que la végétation est sauvage et mal entretenue comme si l'endroit avait été abandonné depuis longtemps.\n" +
                 "Au milieu de la cours se situe un autre terminal.",
 
+            ["CourFouillee1"] = "Chercher en pleine nuit s'avère assez complexe. La pale lueur de la Lune fait pourtant de son mieux.\n" +
+                "Beaucoup de feuilles, pleins de troncs et le bruit des animaux qui s'enfuient dès que {0} s'approche de trop près.\n" +
+                "Soudainement, un choc de plein front. {0} vient de se cogner la tête contre quelque chose de long et dur.\n" +
+                "Identifiant la chose à la main, {0} découvre le manche d'un outil et avec un peu de force, arrive à l'arracher de ce dans quoi il était enfoncé.",
+
+            ["CourFouillee2"] = "C'est une hache ! Une vraie !\n" +
+                "Bon, elle a vue de meilleurs jours mais elle reste utilisable.\n" +
+                "Par curiosité, {0} essaie de mieux voir ce qui a servi de dernière cible à cette hache.\n" +
+                "C'est une forme vaguement humanoide, entièrement constitué d'un métal solide. Difficile d'en tirer plus dans la pénombre ...",
+
+            ["TerminalSalle3.1"] = "Alors que {0} se dirige vers le terminal, des lueurs apparaissent dans l'ombre.\n" +
+                "Plusieurs paires de petits reflets brillants observent {0} sans se révéler entièrement.\n" +
+                "Ce sont probablement des animaux, {0} espère qu'ils ne sont pas aggressifs.",
+
+            ["TerminalSalle3.2"] = "Arrivé au terminal, une voix résonne dans la cour :\n" +
+                "\"Ah, le grand air ! Ce n'est pas souvent que tu sors de ton placard, je devrais t'en féliciter !\"\n" +
+                "\"Mais tu va devoir t'arrêter là. Tu ne sais rien du monde qui t'entoure, particulièrement de ce qui y vit.\"",
+
+            ["TerminalSalle3.3"] = "Le monologue arrive à un fin brutale quand une créature geint, brièvement illuminée par un éclat electrique.\n" +
+                "Une sorte de rongeur vient, sans savoir, de choisir un cable encore alimenté comme dernier repas.\n" +
+                "Les animaux se faufilent bruyement dans la végétation, mais {0} les ignore. De nouvelles énigmes apparaissent déjà sur l'écran du terminal.",
+
+            ["Batch1EnigmeSalle3Fini"] = "Après avoir répondu à une énigme, l'écran s'éteint soudainement.\n" +
+                "Un des animaux sort de l'ombre et se poste directement sur le terminal, ses yeux brillant de façon surnaturelle.\n" +
+                "Une voix étrangement humaine sort de sa gorge : \n" +
+                "\"Les prochaines énigmes que le serveur veux te proposer sont spécifiquement faites pour être impossibles.\"\n" +
+                "\"Tu avances bien et nous portes espoir. Continue son jeu en répondant à nos énigmes et nous allons t'ouvrir la voie.\"",
+
+            ["TransitionSalle3EtSalle4.1"] = "La dernière énigme passée, la créature s'effondre alors que plusieurs autres s'ammassent auprès d'une porte.\n" +
+                "Ensemble, ils arrivent à arracher un panneau protecteur couvrant des cablages electriques.\n" +
+                "Violemment, ils coupent plusieurs cables avec leurs dents jusqu'à ce que la porte s'ouvre.\n" +
+                "{0} passe outre des corps des bêtes encore tremblantes et s'engouffre dans l'ouverture.",
+
+            ["TransitionSalle3EtSalle4.2"] = "Salles après couloirs après salles, {0} avance.\n" +
+                "L'environnement est clairement mieux maintenu, les salles et corridors sont propres et il n'y a aucun terminal ou autre moyen de l'empécher de progresser.\n" +
+                "{0} n'est probablement pas sensé être ici, les animaux lui ont offert un raccourci au prix de leurs vies.\n" +
+                "Au sous-sol, un long couloir attire l'attention de {0}. Il est en terrible état et un terminal se trouve à son bout.\n" +
+                "Une large porte renforcée se tient à coté du terminal, libellée \"Salle des Serveurs\".",
+
 
             ["FontaineAEau"] = "Une fontaine à eau se tient dans un coin de la salle, sa bombonne pas encore vide.\n" +
                 "{0} se désaltère, l'eau a un bon goût d'électrolyte.\n" +
