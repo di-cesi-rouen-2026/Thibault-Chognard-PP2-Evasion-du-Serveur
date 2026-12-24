@@ -74,6 +74,7 @@ namespace Evasion_Du_Serveur_TC
 
         public static void PrendreDegat()
         {
+            ModifierPV(-1);
             if (!GlobalVariable.dejaPerduPV)
             {
                 GlobalVariable.dejaPerduPV = true;
@@ -81,7 +82,7 @@ namespace Evasion_Du_Serveur_TC
                 MyMethods.RegularWriteLine(StoryText.Get("PrendreDegat1", GlobalVariable.nomHero));
                 MyMethods.AttendreContinuer();
             }
-            else if (GlobalVariable.pvRestant > 1)
+            else if (GlobalVariable.pvRestant >= 1)
             {
                 Console.Clear();
                 MyMethods.RegularWriteLine(StoryText.Get("PrendreDegat2", GlobalVariable.nomHero));
@@ -92,10 +93,6 @@ namespace Evasion_Du_Serveur_TC
                 Console.Clear();
                 MyMethods.RegularWriteLine(StoryText.Get("PrendreDegat3", GlobalVariable.nomHero));
                 MyMethods.AttendreContinuer();
-            }
-            ModifierPV(-1);
-            if (GlobalVariable.pvRestant <= 1)
-            {
                 MyMethods.DefaiteHero();
             }
         }
