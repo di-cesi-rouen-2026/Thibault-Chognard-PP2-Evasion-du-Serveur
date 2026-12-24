@@ -8,7 +8,7 @@ namespace Evasion_Du_Serveur_TC
     {
         public static void JeuSalle3()
         {
-            while (GlobalVariable.salleActuelle == 3)
+            while (GlobalVariable.salleActuelle == 3 && GlobalVariable.pvRestant > 0)
             {
                 Console.Clear();
                 Console.WriteLine(HeroStats.CreateHeaderUI());

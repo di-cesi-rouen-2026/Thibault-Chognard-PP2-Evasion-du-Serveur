@@ -17,15 +17,15 @@ namespace Evasion_Du_Serveur_TC
         public static List<string> inventaireHero = new();
         public static int salleActuelle = 1;
 
-        public static bool terminalSalle1Inspecte = false;
-        public static bool finiEnigmesSalle1 = false;
-        public static string preventionSortieSalle1 = "";
         public static Dictionary<string, string> menuSalle1 = new Dictionary<string, string>
         {
             ["1"] = "S'approcher du terminal",
             ["2"] = "Fouiller les casiers"
         };
-
+        public static bool terminalSalle1Inspecte = false;
+        public static bool finiEnigmesSalle1 = false;
+        public static string preventionSortieSalle1 = "";
+        
         public static Dictionary<string, string> menuSalle2 = new Dictionary<string, string>
         {
             ["1"] = "S'approcher du terminal",
@@ -43,5 +43,14 @@ namespace Evasion_Du_Serveur_TC
         public static bool secondeHacheObtenue = false;
         public static bool terminalSalle3Inspecte = false;
         public static bool finiEnigmesSalle3 = false;
+
+        public static Dictionary<string, string> menuSalle4 = new Dictionary<string, string>
+        {
+            ["1"] = "S'approcher du terminal",
+            ["2"] = "Faire une pause toilettes"
+        };
+        public static bool toilettesVisite = false;
+        public static bool terminalSalle4Inspecte = false;
+        public static bool finiEnigmesSalle4 = false;
     }
 }

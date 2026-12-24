@@ -73,7 +73,7 @@ public class MyMethods
     public static string CreerTexteGarbage()
     {
         string texte = "";
-        int longueurReponse = Random.Shared.Next(6, 20);
+        int longueurReponse = Random.Shared.Next(6, 40);
         for(int i = 0; i < longueurReponse; i++)
         {
             int jet = Random.Shared.Next(100);

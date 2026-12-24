@@ -30,7 +30,7 @@ namespace Evasion_Du_Serveur_TC
                  "Cette salle n'a qu'une seule porte de sortie.\n" +
                  "C'est une grande porte métallique, un terminal d'accès est fixé au mur.",
 
-            ["CasierFouiller"] ="{0} fouille les casiers et placards\n" +
+            ["CasierFouiller"] ="{0} fouille les casiers et placards.\n" +
                 "Il ne semble n'y avoir rien d'utile dans les premiers ...\n" +
                 "Ni dans les suivants ...\n" +
                 "Oh ! Le dernier placard contient une hache de pompier !\n" +
@@ -123,10 +123,35 @@ namespace Evasion_Du_Serveur_TC
                 "Au sous-sol, un long couloir attire l'attention de {0}. Il est en terrible état et un terminal se trouve à son bout.\n" +
                 "Une large porte renforcée se tient à coté du terminal, libellée \"Salle des Serveurs\".",
 
+            ["TerminalSalle4"] = "{0} s'approche du terminal quand soudainement, une voix immense retentit dans le couloir.\n" +
+                "\"QU'EST CE QUE TU FAIS LA ? JE TE PERD DE VUE QUELQUE MINUTES ET TU OUTREPASSES LE SYSTEME ENTIER !\"\n" +
+                "La voix se tait, comme laissant place à une réflexion intense.\n" +
+                "\"Impressionant. Un retournement de situation comme celui ci est sûr de faire quelques millionaires ce soir, ainsi que beaucoup de malheureux, ahaha !\"\n" +
+                "\"Très bien, nous serons donc deux à tricher. Les énigmes associées à ce terminal sont usuellement sur le thème de l'astrophysique ...\"\n" +
+                "\"Mais c'est bien trop simple, alors je vais les échanger avec un thème qui te mènera à ta perte sans aucun doutes ...\"\n" +
+                "\"J'ai pu confirmer plus tôt ton incompétence avec les langues, prépare toi à une leçon finale, en anglais !\"",
 
-            ["FontaineAEau"] = "Une fontaine à eau se tient dans un coin de la salle, sa bombonne pas encore vide.\n" +
+            ["Batch1EnigmeSalle4Fini"] = "\"Oooh, ca ne va pas se passer comme ca ...\"\n" +
+                "\"You need to be stopped. I can't afford to have a winner.\"\n" +
+                "Sur ces mots, l'interface entière du terminal change et passe en langue anglaise !",
+
+            ["TransitionSalle4EtSalle5.1"] = "La large porte s'ouvre, un air souillé à l'odeur metallique s'en échappe.\n" +
+                "{0} entre prudemment dans une large pièce, des centaines d'étagères sont alignées, toutes remplies d'ordinateurs.\n" +
+                "L'endroit est chaud et humide, le bruit des ventilateurs est assourdissant.\n" +
+                "Plaqué contre le mur opposé se trouve un écran massif auquel est accolé une console interface.\n" +
+                "Soudainement, l'écran prend vie.",
+
+            ["TransitionSalle4EtSalle5.2"] = "\"Bienvenue ! Bienvenue à tous pour cette finale accelérée ! Laissez moi entendre vos applaudissements !\"\n" +
+                "Un moment de silence passe. {0} se demande à qui parle le serveur.\n" +
+                "\"Excellent, excellent ! Nous vous avons fait attendre suffisamment longtemps, passons maintenant au jeu ! Approche toi donc, {0} ...\"",
+
+            ["FontaineAEau1"] = "Une fontaine à eau se tient dans un coin de la salle, sa bombonne pas encore vide.\n" +
                 "{0} se désaltère, l'eau a un bon goût d'électrolyte.\n" +
                 "{0} se sent en meilleure forme !",
+
+            ["FontaineAEau2"] = "Avant de retourner risquer sa vie, {0} décide de rapidement revenir quelques couloirs plus tôt.\n"+
+                "Passer au toilette permet à {0} d'être dans les meilleures conditions possible et de légèrement se calmer.\n"+
+                "L'eau du robinet sent légèrement le liquide de refroidissement, un régal.",
 
             ["UtiliserHache1"] = "Face à la peur de se tromper, {0} commence à paniquer\n" +
                 "Une mauvaise réponse pourrait être fatale.\n" +

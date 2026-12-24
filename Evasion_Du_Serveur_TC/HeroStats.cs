@@ -94,7 +94,7 @@ namespace Evasion_Du_Serveur_TC
                 MyMethods.AttendreContinuer();
             }
             ModifierPV(-1);
-            if (GlobalVariable.pvRestant <= 0)
+            if (GlobalVariable.pvRestant <= 1)
             {
                 MyMethods.DefaiteHero();
             }

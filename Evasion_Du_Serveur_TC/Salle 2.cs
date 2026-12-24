@@ -8,7 +8,7 @@ namespace Evasion_Du_Serveur_TC
     {
         public static void JeuSalle2()
         {
-            while (GlobalVariable.salleActuelle == 2)
+            while (GlobalVariable.salleActuelle == 2 && GlobalVariable.pvRestant > 0)
             {
                 Console.Clear();
                 Console.WriteLine(HeroStats.CreateHeaderUI());
@@ -63,7 +63,7 @@ namespace Evasion_Du_Serveur_TC
                         break;
                     case "2":
                         Console.Clear();
-                        MyMethods.RegularWriteLine(StoryText.Get("FontaineAEau", GlobalVariable.nomHero));
+                        MyMethods.RegularWriteLine(StoryText.Get("FontaineAEau1", GlobalVariable.nomHero));
                         MyMethods.AttendreContinuer();
                         GlobalVariable.pvRestant += 1;
                         GlobalVariable.fontaineUtilisees += 1;

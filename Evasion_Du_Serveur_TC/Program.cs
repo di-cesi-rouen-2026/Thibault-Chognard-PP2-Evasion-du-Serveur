@@ -21,5 +21,7 @@ internal class Program
 
         Salle_3.JeuSalle3();
 
+        Salle_4.JeuSalle4();
+
     }
 }
