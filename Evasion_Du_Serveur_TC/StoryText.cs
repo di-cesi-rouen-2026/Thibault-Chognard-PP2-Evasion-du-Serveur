@@ -21,6 +21,8 @@ namespace Evasion_Du_Serveur_TC
                 "La vision est dérobée à {0}, mais ce coup-ci, elle ne revient pas.\n" +
                 "{0} s'effondre, sans vie.\n",
 
+
+
             ["Intro1"] = "Est ce l'intérieur du datacenter du CESI ?\n" +
                 "L'endroit semble avoir été saccagé.\n" +
                 "Des placards et casiers sont éparpillés, certains renversés.\n" +
@@ -68,6 +70,8 @@ namespace Evasion_Du_Serveur_TC
                 "Soudainement, un terminal s'allume alors que la porte de sortie se referme.\n" +
                 "Il semble qu'il est loin d'en être fini ...",
 
+
+
             ["TerminalSalle2"] = "\"Te voila dans ce qui fut la salle préférée des employés !\"\n" +
                 "\"Tu vois le bloc sono dans contre le mur ? Ils s'écoutaient de la musique durant leur pauses.\"\n" +
                 "\"Qu'est ce qu'une chose sans âme sait sur la musique, dit moi, {0} ?\"\n" +
@@ -83,6 +87,8 @@ namespace Evasion_Du_Serveur_TC
                 "Elle mène à l'extérieur, sur le jardin intérieur du datacenter du CESI. L'air est froid, la lune est pleine.\n" +
                 "{0} remarque que la végétation est sauvage et mal entretenue comme si l'endroit avait été abandonné depuis longtemps.\n" +
                 "Au milieu de la cours se situe un autre terminal.",
+
+
 
             ["CourFouillee1"] = "Chercher en pleine nuit s'avère assez complexe. La pale lueur de la Lune fait pourtant de son mieux.\n" +
                 "Beaucoup de feuilles, pleins de troncs et le bruit des animaux qui s'enfuient dès que {0} s'approche de trop près.\n" +
@@ -117,6 +123,8 @@ namespace Evasion_Du_Serveur_TC
                 "Violemment, ils coupent plusieurs cables avec leurs dents jusqu'à ce que la porte s'ouvre.\n" +
                 "{0} passe outre des corps des bêtes encore tremblantes et s'engouffre dans l'ouverture.",
 
+
+
             ["TransitionSalle3EtSalle4.2"] = "Salles après couloirs après salles, {0} avance.\n" +
                 "L'environnement est clairement mieux maintenu, les salles et corridors sont propres et il n'y a aucun terminal ou autre moyen de l'empécher de progresser.\n" +
                 "{0} n'est probablement pas sensé être ici, les animaux lui ont offert un raccourci au prix de leurs vies.\n" +
@@ -144,6 +152,10 @@ namespace Evasion_Du_Serveur_TC
             ["TransitionSalle4EtSalle5.2"] = "\"Bienvenue ! Bienvenue à tous pour cette finale accelérée ! Laissez moi entendre vos applaudissements !\"\n" +
                 "Un moment de silence passe. {0} se demande à qui parle le serveur.\n" +
                 "\"Excellent, excellent ! Nous vous avons fait attendre suffisamment longtemps, passons maintenant au jeu ! Approche toi donc, {0} ...\"",
+
+
+
+
 
             ["FontaineAEau1"] = "Une fontaine à eau se tient dans un coin de la salle, sa bombonne pas encore vide.\n" +
                 "{0} se désaltère, l'eau a un bon goût d'électrolyte.\n" +

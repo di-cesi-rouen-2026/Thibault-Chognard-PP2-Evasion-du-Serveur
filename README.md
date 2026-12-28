@@ -14,9 +14,5 @@ Thème des salles =
 
 &#x09;4.Anglais
 
-&#x09;5.Informatique
-
-
-
-
+&#x09;5.Aléatoire
 

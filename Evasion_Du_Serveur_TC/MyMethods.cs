@@ -77,11 +77,11 @@ public class MyMethods
         for(int i = 0; i < longueurReponse; i++)
         {
             int jet = Random.Shared.Next(100);
-            if (jet < 33)
+            if (jet < 32)
             {
                 texte+="░";
             }
-            else if(jet < 66)
+            else if(jet < 65)
             {
                 texte+="▒";
             }
