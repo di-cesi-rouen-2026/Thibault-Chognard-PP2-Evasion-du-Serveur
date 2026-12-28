@@ -118,15 +118,39 @@ public class MyMethods
 
     public static void DefaiteHero()
     {
+        Console.ForegroundColor = ConsoleColor.DarkRed;
+        Console.Clear();
         if (GlobalVariable.salleActuelle == 1)
         {
-            Console.Clear();
-            Console.ForegroundColor = ConsoleColor.DarkRed;
             MyMethods.FastWriteLine(StoryText.Get("Défaite1", GlobalVariable.nomHero));
             AttendreContinuer();
-            MyMethods.SlowWriteLine(StoryText.Get("Défaite1.1", GlobalVariable.nomHero));
-            AttendreContinuer();
-            Environment.Exit(0);
         }
+        else if(GlobalVariable.salleActuelle == 2)
+        {
+            MyMethods.RegularWriteLine(StoryText.Get("Défaite2", GlobalVariable.nomHero));
+            AttendreContinuer();
+        }
+        else if(GlobalVariable.salleActuelle == 3)
+        {
+            MyMethods.RegularWriteLine(StoryText.Get("Défaite3", GlobalVariable.nomHero));
+            AttendreContinuer();
+        }
+        else if(GlobalVariable.salleActuelle == 4)
+        {
+            MyMethods.RegularWriteLine(StoryText.Get("Défaite4", GlobalVariable.nomHero));
+            AttendreContinuer();
+        }
+        else if(GlobalVariable.salleActuelle == 5)
+        {
+            MyMethods.RegularWriteLine(StoryText.Get("Défaite5", GlobalVariable.nomHero));
+            AttendreContinuer();
+        }
+        MyMethods.SlowWriteLine(StoryText.Get("DéfaiteFinal", GlobalVariable.nomHero));
+        AttendreContinuer();
+        Environment.Exit(0);
+    }
+    public static void VictoireHero()
+    {
+
     }
 }

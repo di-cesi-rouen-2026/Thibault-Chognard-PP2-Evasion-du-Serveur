@@ -130,6 +130,7 @@ namespace Evasion_Du_Serveur_TC
                 HandleQuestion(nouvelleQuestion);
                 questionsDejaUtilise.Add(Convert.ToInt32(nouvelleQuestion["ID"]));
                 compteurEnigmesFinie++;
+                GlobalVariable.nombreQuestionsRepondues++;
             }
         }
         public static void CycleQuestionsGuardians(int numeroSalle)
@@ -148,6 +149,7 @@ namespace Evasion_Du_Serveur_TC
                 HandleQuestionGuardian(nouvelleQuestion);
                 questionsDejaUtilise.Add(Convert.ToInt32(nouvelleQuestion["ID"]));
                 compteurEnigmesFinie++;
+                GlobalVariable.nombreQuestionsRepondues++;
             }
         }
         public static void UtiliserHache()

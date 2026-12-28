@@ -155,6 +155,12 @@ namespace Evasion_Du_Serveur_TC
 
 
 
+            ["TerminalSalle5"] = "",
+
+            ["Batch1EnigmeSalle5Fini"] = "",
+
+            ["Victoire1"] = "",
+
 
 
             ["FontaineAEau1"] = "Une fontaine à eau se tient dans un coin de la salle, sa bombonne pas encore vide.\n" +
@@ -174,7 +180,13 @@ namespace Evasion_Du_Serveur_TC
             ["Défaite1"] = "\"AHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHA" +
                 "AHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHA" +
                 "AHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHAAHAHAHAHAHAHAHA\"\n",
-            ["Défaite1.1"] = "\"Ahhhhhhh, c'est drôle à chaque fois.\"\n"
+
+            ["Défaite2"] = "Le son s'estompe et les lumières s'éteignent. L'endroit revient au silence, comme si tout s'était déroulé comme prévu.\n",
+            ["Défaite3"] = "Sous la pâle lueur de la Lune repose la cour. Plus aucun mouvement, aucun bruit, aucune vie ne se manifestera jusqu'au prochain jeu.\n",
+            ["Défaite4"] = "La grande porte reste scellée pour une éternité de plus. Le datacenter retombe dans la pénombre alors que le serveur compte ses victoires.\n",
+            ["Défaite5"] = "\n",
+
+            ["DéfaiteFinal"] = "\"Ahhhhhhh, c'est drôle à chaque fois.\"\n"
 
         };
 
